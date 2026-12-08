@@ -11,16 +11,40 @@ for that day on a single page laid out like a fancy restaurant menu.
 
 1. A scheduled GitHub Action runs `scripts/ci-menu.mjs`, which fetches lunch
    and breakfast from the Sifted Bellevue portal API and writes a normalized
-   `data/menu.json` grouped by day. Backup cron slots skip rescraping when a
-   valid same-week menu is already deployed; empty scrapes fall back to the
-   last good menu instead of wiping the site.
+   `data/menu.json` grouped by day. On weekends it targets the upcoming week.
+   Empty or partial scrapes fall back to the last good menu (deployed site or
+   the committed `data/menu.json`) instead of wiping the site.
 2. The static site (`index.html` + `styles.css` + `app.js`) loads
    `data/menu.json` and renders the selected day.
-3. The Action then publishes the site to GitHub Pages.
+3. The Action publishes the site to GitHub Pages (skipped on scheduled runs
+   when the menu hasn't changed) and commits the refreshed `data/menu.json`
+   back to `main`, so pull before editing it locally.
 
-The scraper runs on a weekday morning schedule (early slots plus a Monday
-~7:17 PT catch-up after Sifted usually posts the new week) and on every push
-to `main`. Run it manually from the **Actions** tab via _Run workflow_.
+### Schedule
+
+GitHub's cron is best-effort: scheduled runs here regularly start 2–13 hours
+late, and some are dropped. So the workflow runs many cheap slots instead of a
+few precise ones: hourly on Sunday, every 30 minutes from Sunday ~4pm through
+Monday ~10:40am PT, and a few times each Tue–Fri morning. It also runs on every
+push to `main` and manually from the **Actions** tab via _Run workflow_.
+
+GitHub disables scheduled workflows in public repos after 60 days without a
+commit. The weekly menu commit (plus an empty keepalive commit after 30 quiet
+days) prevents that. If it does get disabled, re-enable it from
+**Actions → Scrape & Deploy → Enable workflow**.
+
+### Guaranteed Monday 8am refresh (optional)
+
+Manual/API dispatches start right away, unlike cron. To pin the refresh to
+8am, point an external scheduler (e.g. [cron-job.org](https://cron-job.org))
+at the workflow dispatch API every Monday at 7:45 and 8:00 America/Los_Angeles:
+
+```
+POST https://api.github.com/repos/sfc-gh-harkim/sifted-menu/actions/workflows/deploy.yml/dispatches
+Authorization: Bearer <fine-grained PAT with Actions: read & write on this repo>
+Accept: application/vnd.github+json
+Body: {"ref":"main"}
+```
 
 ## Local development
 

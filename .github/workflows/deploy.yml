@@ -4,25 +4,21 @@ on:
   push:
     branches: [main]
   schedule:
-    # GitHub Actions cron is best-effort: jobs often start 1–3 hours late during
-    # weekday peak load (we've seen 07:17 PDT slots land ~10:00). Schedule ~3h
-    # earlier than the desired finish time so breakfast (ends 9:30) still gets
-    # fresh data. Off-minute marks reduce collision with other repos' :00 jobs.
-    # All times below are PDT (UTC−7); PST runs an hour earlier locally.
-    - cron: "23 10 * * 1-5"  # ~03:23 PDT — primary (always scrapes)
-    - cron: "17 11 * * 1-5"  # ~04:17 PDT — backup (skip if same-week menu ok)
-    - cron: "43 12 * * 1-5"  # ~05:43 PDT — safety net (skip if same-week menu ok)
-    # Monday-only: Sifted usually posts the new week around 7am. Always scrapes
-    # so we pick up the menu even if the early weekday slots landed before it
-    # was published (or were delayed/dropped by GHA).
-    - cron: "17 14 * * 1"    # Mon ~07:17 PDT — breakfast catch-up (always scrapes)
+    # GitHub Actions cron is best-effort: since Sept 2026 Monday runs have
+    # started 2–13 hours after their scheduled time, and some are dropped. A
+    # handful of fixed slots can't hit "fresh by 8am", so instead we schedule
+    # many cheap runs from Sunday through Monday morning. Every run scrapes,
+    # whichever one lands first after Sifted publishes wins, and runs whose
+    # menu is unchanged skip the deploy. All times are UTC (PST = UTC−8,
+    # PDT = UTC−7); off-minute marks avoid the :00 rush.
+    - cron: "17 18 * * 6"         # Sat ~10am PT — next week, if already published
+    - cron: "41 12-23 * * 0"      # Sun hourly, ~4am–4pm PT
+    - cron: "11,41 0-18 * * 1"    # Mon every 30 min, Sun ~4pm → Mon ~10:40am PT
+    - cron: "17 9,11,13,15,17 * * 2-5"  # Tue–Fri, ~1am–10am PT mid-week updates
   workflow_dispatch:
-    # Re-enable after GitHub auto-disables scheduled workflows for 60-day inactivity.
-
-permissions:
-  contents: read
-  pages: write
-  id-token: write
+  # For a guaranteed 8am refresh, an external scheduler can POST to
+  # /repos/sfc-gh-harkim/sifted-menu/actions/workflows/deploy.yml/dispatches
+  # (see README). Dispatch events start immediately, unlike schedule events.
 
 concurrency:
   group: pages
@@ -31,31 +27,57 @@ concurrency:
 jobs:
   build:
     runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      contents: write
     env:
-      CRON_SLOT: >-
-        ${{
-          github.event_name == 'schedule' && github.event.schedule == '23 10 * * 1-5' && 'primary' ||
-          github.event_name == 'schedule' && github.event.schedule == '17 11 * * 1-5' && 'backup' ||
-          github.event_name == 'schedule' && github.event.schedule == '43 12 * * 1-5' && 'safety' ||
-          github.event_name == 'schedule' && github.event.schedule == '17 14 * * 1' && 'monday-breakfast' ||
-          'manual'
-        }}
+      TZ: America/Los_Angeles
+    outputs:
+      deploy: ${{ steps.menu.outputs.deploy }}
     steps:
       - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
 
       - uses: actions/setup-node@v4
         with:
           node-version: 20
 
-      - run: npm install --no-audit --no-fund
-
       - name: Build menu data
+        id: menu
         run: npm run build-menu
 
       - name: Verify menu data
         run: node --input-type=module -e "import { readFileSync } from 'node:fs'; import { isValidMenu } from './scripts/scrape.mjs'; const menu = JSON.parse(readFileSync('data/menu.json','utf8')); if (!isValidMenu(menu)) { throw new Error('menu.json is empty or invalid'); } console.log('OK:', menu.weekLabel, menu.days.length, 'days');"
 
+      # GitHub disables scheduled workflows in public repos after 60 days with
+      # no commits. Committing the refreshed menu (weekly) counts as activity;
+      # the empty commit covers long stretches where the menu doesn't change.
+      - name: Commit menu and keep schedule alive
+        if: github.ref == 'refs/heads/main'
+        continue-on-error: true
+        env:
+          COMMIT_MENU: ${{ steps.menu.outputs.commit }}
+          WEEK: ${{ steps.menu.outputs.week }}
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          committed=false
+          if [ "$COMMIT_MENU" = "true" ]; then
+            git add data/menu.json
+            git commit -m "Refresh menu for $WEEK"
+            committed=true
+          elif [ $(( $(date +%s) - $(git log -1 --format=%ct) )) -gt $(( 30 * 86400 )) ]; then
+            git commit --allow-empty -m "Keep scheduled workflow active"
+            committed=true
+          fi
+          if [ "$committed" = "true" ]; then
+            git pull --rebase origin main
+            git push origin HEAD:main
+          fi
+
       - name: Stage site
+        if: steps.menu.outputs.deploy == 'true'
         run: |
           mkdir -p _site
           cp index.html styles.css app.js _site/
@@ -63,12 +85,18 @@ jobs:
           cp data/menu.json _site/data/menu.json
 
       - uses: actions/upload-pages-artifact@v3
+        if: steps.menu.outputs.deploy == 'true'
         with:
           path: _site
 
   deploy:
     needs: build
+    if: needs.build.outputs.deploy == 'true'
     runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      pages: write
+      id-token: write
     environment:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}
