@@ -38,16 +38,42 @@ const __dirname = dirname(fileURLToPath(import.meta.url));
 const ROOT = resolve(__dirname, "..");
 const OUT_PATH = resolve(ROOT, "data", "menu.json");
 
-async function fetchJson(url) {
+const FETCH_ATTEMPTS = 4;
+const FETCH_TIMEOUT_MS = 20_000;
+
+const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
+
+async function fetchJsonOnce(url) {
   const res = await fetch(url, {
     headers: {
       "user-agent":
         "Mozilla/5.0 (Macintosh; Intel Mac OS X 14_0) AppleWebKit/537.36 (KHTML, like Gecko) sifted-menu-scraper/2.0",
       accept: "application/json",
     },
+    signal: AbortSignal.timeout(FETCH_TIMEOUT_MS),
   });
-  if (!res.ok) throw new Error(`Failed to fetch ${url}: ${res.status}`);
+  if (!res.ok) {
+    const err = new Error(`Failed to fetch ${url}: ${res.status}`);
+    err.retryable = res.status === 429 || res.status >= 500;
+    throw err;
+  }
   return res.json();
+}
+
+async function fetchJson(url) {
+  for (let attempt = 1; ; attempt++) {
+    try {
+      return await fetchJsonOnce(url);
+    } catch (err) {
+      const retryable = err.retryable ?? true;
+      if (!retryable || attempt >= FETCH_ATTEMPTS) throw err;
+      const delay = 2 ** attempt * 1000;
+      process.stderr.write(
+        `Retrying ${url} in ${delay / 1000}s (attempt ${attempt} failed: ${err.message})\n`,
+      );
+      await sleep(delay);
+    }
+  }
 }
 
 function normalizeBrand(name) {
@@ -93,6 +119,18 @@ function mondayOfWeek(ref = new Date()) {
   const day = d.getDay();
   const offset = day === 0 ? -6 : 1 - day;
   d.setDate(d.getDate() + offset);
+  return d;
+}
+
+// On Saturday/Sunday the useful menu is the upcoming week's, so scrape (and
+// compare against) next Monday's week instead of the one that just ended.
+export function targetWeekRef(now = new Date()) {
+  const d = new Date(now);
+  const day = d.getDay();
+  if (day === 6 || day === 0) {
+    d.setHours(12, 0, 0, 0);
+    d.setDate(d.getDate() + (day === 6 ? 2 : 1));
+  }
   return d;
 }
 
@@ -202,11 +240,11 @@ function lunchStationsFromPayload(payload) {
   return byId;
 }
 
-export async function scrapeMenu() {
+export async function scrapeMenu(ref = targetWeekRef()) {
   const marketId = await getBellevueMarketId();
   const days = [];
 
-  for (const date of weekdayDatesForWeek()) {
+  for (const date of weekdayDatesForWeek(ref)) {
     const isoDate = isoDateLocal(date);
     process.stderr.write(`Fetching ${isoDate}...\n`);
 
@@ -242,7 +280,7 @@ export async function scrapeMenu() {
 
   return {
     generatedAt: new Date().toISOString(),
-    weekLabel: weekLabelForDate(),
+    weekLabel: weekLabelForDate(ref),
     surveyUrl:
       "https://cxmresponse.omnixm.com/#/response?q=%26%25$%2Fsid232974%26%25$%2F%3D6399%3DRestaurant%3Dfalse%3D0%3D0%3D0%3DWebLink%3D0",
     sources: [
