@@ -17,7 +17,7 @@ on:
     - cron: "17 9,11,13,15,17 * * 2-5"  # Tue–Fri, ~1am–10am PT mid-week updates
   workflow_dispatch:
   # For a guaranteed 8am refresh, an external scheduler can POST to
-  # /repos/sfc-gh-harkim/sifted-menu/actions/workflows/deploy.yml/dispatches
+  # /repos/sfc-gh-harkim/sifted-menu/actions/workflows/scrape-deploy.yml/dispatches
   # (see README). Dispatch events start immediately, unlike schedule events.
 
 concurrency:

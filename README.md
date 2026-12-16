@@ -40,7 +40,7 @@ Manual/API dispatches start right away, unlike cron. To pin the refresh to
 at the workflow dispatch API every Monday at 7:45 and 8:00 America/Los_Angeles:
 
 ```
-POST https://api.github.com/repos/sfc-gh-harkim/sifted-menu/actions/workflows/deploy.yml/dispatches
+POST https://api.github.com/repos/sfc-gh-harkim/sifted-menu/actions/workflows/scrape-deploy.yml/dispatches
 Authorization: Bearer <fine-grained PAT with Actions: read & write on this repo>
 Accept: application/vnd.github+json
 Body: {"ref":"main"}
