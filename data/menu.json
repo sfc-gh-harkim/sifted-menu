@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T21:07:15.683Z",
+  "generatedAt": "2026-12-17T15:49:29.954Z",
   "weekLabel": "Week of 14 December",
   "surveyUrl": "https://cxmresponse.omnixm.com/#/response?q=%26%25$%2Fsid232974%26%25$%2F%3D6399%3DRestaurant%3Dfalse%3D0%3D0%3D0%3DWebLink%3D0",
   "sources": [
@@ -1827,6 +1827,16 @@
               "title": "SWEET EAT",
               "description": "",
               "allergens": []
+            },
+            {
+              "title": "Cranberry Orange Muffins",
+              "description": "Milk, rice bran oil, egg, yogurt, flour, sugar, baking powder, salt, nutmeg, orange zest, cranberries, white chocolate chips, coarse sugar",
+              "allergens": [
+                "Egg",
+                "Milk",
+                "Soy",
+                "Wheat"
+              ]
             }
           ],
           "inService": true
@@ -1839,19 +1849,29 @@
         "hero": "Breakfast Baguette with Pesto, Egg, Swiss Cheese",
         "dishes": [
           {
-            "title": "Breakfast baguette with Pesto, \"Tofu Egg\" & Swiss Cheese",
-            "description": "Baguette ,Tofu, butter, salt, pepper, swiss cheese, pesto (pistachio, basil, spinach, olive oil, parmesan cheese, Almond, sunflower seeds, garlic) potato",
+            "title": "Breakfast Baguette with Pork, Cheese & Egg",
+            "description": "Baguette, liquid egg*, butter, salt, pepper, cheddar cheese, Salami (pork), Potato",
             "allergens": [
+              "Egg",
+              "Milk",
               "Soy",
-              "Tree nuts (almond)"
+              "Wheat"
             ]
           },
           {
-            "title": "Breakfast Baguette with Pesto, Egg, Swiss Cheese",
-            "description": "Baguette, liquid egg*, butter, salt, pepper, swiss cheese, pesto (pistachio, basil, spinach, olive oil, parmesan cheese, Almond, sunflower seeds, garlic), Salami (pork), Potato",
+            "title": "Breakfast baguette with \"Tofu Egg\" & Cheese",
+            "description": "Baguette ,Tofu, butter, salt, pepper, Cheddar cheese, potato",
             "allergens": [
+              "Milk",
               "Soy",
-              "Tree nuts (almond)"
+              "Wheat"
+            ]
+          },
+          {
+            "title": "Spicy Aioli",
+            "description": "Vegan Mayonnaise*, Paprika, salt, pepper, cayenne, chipotle",
+            "allergens": [
+              "Soy"
             ]
           }
         ],
