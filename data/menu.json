@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T15:49:29.954Z",
+  "generatedAt": "2026-12-17T21:15:01.633Z",
   "weekLabel": "Week of 14 December",
   "surveyUrl": "https://cxmresponse.omnixm.com/#/response?q=%26%25$%2Fsid232974%26%25$%2F%3D6399%3DRestaurant%3Dfalse%3D0%3D0%3D0%3DWebLink%3D0",
   "sources": [
@@ -1439,12 +1439,12 @@
             },
             {
               "title": "CABBAGE STEAKS WITH GARBANZO BEANS",
-              "description": "NEED",
+              "description": "Cabbage, Garbanzo beans, olive oil",
               "allergens": []
             },
             {
-              "title": "VEGAN SOUP",
-              "description": "",
+              "title": "Carrot & Zucchini SOUP",
+              "description": "Carrot, Zucchini, Cauliflower, vegetable stock, onions, garlic, salt, pepper, herbs",
               "allergens": []
             },
             {
@@ -1453,7 +1453,7 @@
               "allergens": []
             },
             {
-              "title": "CAULIFLOWER",
+              "title": "Steamed CAULIFLOWER",
               "description": "Cauliflower",
               "allergens": []
             }
@@ -1474,7 +1474,7 @@
             },
             {
               "title": "PEANUT SESAME SALVADORIAN PORK GUISADO",
-              "description": "Pork Butt, Onion, Garlic, Oregano, Pepita, Guajillo Chili, Pepita, Cumin, Worcestershire sauce, Achiote, Diced Tomato, Sesame seed, Peanut, Bay Leaf, Potato, Carrot, Chayote, White",
+              "description": "Pork Butt, Onion, Garlic, Oregano, Pepita, Guajillo Chili, Pepita, Cumin, Vegan Worcestershire sauce*, Achiote, Diced Tomato, Sesame seed, Peanut, Bay Leaf, Potato, Carrot, Chayote, White vinegar",
               "allergens": [
                 "Peanut",
                 "Sesame",
@@ -1483,7 +1483,7 @@
             },
             {
               "title": "ROASTED PLANTAINS",
-              "description": "Cinnamon, Sugar, Clove, Salt, Plantain",
+              "description": "Cinnamon, Sugar, Clove, Salt, Plantain, rice bran oil",
               "allergens": []
             },
             {
@@ -1496,7 +1496,7 @@
             },
             {
               "title": "SESAME PEANUT TOMATO BRAISED BEANS",
-              "description": "Butternut Squash Onion, Garlic, Oregano, Pepita, White beans, Vegetable stock, Guajillo Chili, Pepita, Cumin, Worcestershire sauce, Achiote, Diced Tomato, Sesame seed, Peanut, Bay Leaf, Potato, Carrot, Chayote, White Vinegar",
+              "description": "Butternut Squash Onion, Garlic, Oregano, Pepita, White beans, Vegetable stock, Guajillo Chili, Pepita, Cumin, Vegan Worcestershire sauce*, Achiote, Diced Tomato, Sesame seed, Peanut, Bay Leaf, Potato, Carrot, White Vinegar",
               "allergens": [
                 "Peanut",
                 "Sesame",
@@ -1515,42 +1515,36 @@
           "dishes": [
             {
               "title": "KACHUMBER SALAD",
-              "description": "Cucumber, red Onion, Roma Tomato, Green chili, Cilantro, Lime Juice, Cumin, Salt, Pepper, Chaat Masala*",
+              "description": "Cucumber, red Onion, Roma Tomato, Green chili, Cilantro, Lime Juice, Cumin, Salt, Pepper, Chaat Masala*, scallion,",
               "allergens": []
             },
             {
               "title": "CHILI GARLIC FRIED RICE",
-              "description": "Bell Pepper, Onion, Carrot, Tamari*, Green Chili Sauce*, Vinegar, MSG, Salt, Rice Bran Oil",
-              "allergens": [
-                "Soy"
-              ]
-            },
-            {
-              "title": "CHILI Cauliflower",
-              "description": "Cauliflower, Tamari*, Green Chili Sauce*, Red Chili Sauce*, Vinegar, White Pepper, Salt, Black Pepper, Rice Bran Oil",
+              "description": "Bell Pepper, Onion, Carrot, Tamari*, cumin seeds, MSG, Salt, Rice Bran Oil",
               "allergens": [
                 "Soy"
               ]
             },
             {
               "title": "MUSHROOM CHILI",
-              "description": "Shiitake mushroom, Button Mushroom, Tamari*, Green Chili Sauce, Red Chili Sauce, Vinegar, White Pepper, Salt, Black Pepper, Rice Bran Oil",
+              "description": "Button Mushroom, Tamari*, Green Chili, Vinegar, White Pepper, Salt, Black Pepper, Rice Bran Oil",
               "allergens": [
                 "Soy"
               ]
             },
             {
               "title": "Halal CHILI CHICKEN",
-              "description": "Halal Chicken Thigh, Onion, Bell Pepper, Green Chili, Cilantro, Scallion, Tamari*, Green Chili Sauce*, Red Chili Sauce*, Vinegar, White Pepper, Salt, Black Pepper, Rice Bran Oil",
+              "description": "Halal Chicken Thigh, Cilantro, Scallion, Tamari*, Vinegar, White Pepper, Salt, Black Pepper, Rice Bran Oil, Sriracha, ketchup*, sugar",
               "allergens": [
                 "Soy"
               ]
             },
             {
               "title": "VEGETABLE MANCHURIAN",
-              "description": "Celery, Cabbage, Carrots, Onion, white pepper, Salt, Black Pepper, Cornstarch, Rice Flour, Tamari*, Green Chili Sauce*, Red Chili Sauce*, Vinegar",
+              "description": "Celery, Cabbage, Carrots, Onion, white pepper, Salt, Black Pepper, Cornstarch, Rice Flour, Tamari*,  Vinegar, ketchup*, sugar, garlic, ginger, flour",
               "allergens": [
-                "Soy"
+                "Soy",
+                "Wheat"
               ]
             },
             {
@@ -1571,25 +1565,25 @@
           "heroAllergens": [],
           "dishes": [
             {
-              "title": "CHOPPED SALAD",
-              "description": "romaine lettuce, raddichio, garbanzo beans, tomato, pickled red onion, pepperoncini peppers, red wine vinegar, garlic, oregano, basil, onion powder, salt, black pepper, olive oil",
-              "allergens": []
+              "title": "Steak & Cheese Bialy",
+              "description": "Pizza Dough (Flour, Barley Malt, Yeast, Olive Oil, Salt, Edison Bread Flour) Sliced Beef, Onion, Adobo Seasoning (Garlic powder, Onion Powder, Salt, Oregano, Black Pepper, Turmeric, Cumin), Rice Bran Oil, American Cheese, nigella seeds, chives, truffle oil, garlic confit",
+              "allergens": [
+                "Milk",
+                "Wheat"
+              ]
             },
             {
               "title": "Caramelized Onion & Mushroom Bialy",
-              "description": "Pizza Dough (Flour, Barley Malt, Yeast, Olive Oil, Salt, Edison Bread Flour) Onion, Mushroom, Rice Bran Oil, Herbs, Cheese",
+              "description": "Pizza Dough (Flour, Barley Malt, Yeast, Olive Oil, Salt, Edison Bread Flour) Onion, Mushrooms, Rice Bran Oil, Herbs, salt, pepper, mozzarella, chives, mushroom seasoning*, truffle oil, garlic confit",
               "allergens": [
                 "Milk",
                 "Wheat"
               ]
             },
             {
-              "title": "Steak & Cheese Bialy",
-              "description": "Pizza Dough (Flour, Barley Malt, Yeast, Olive Oil, Salt, Edison Bread Flour) Sliced Beef, Onion, Adobo Seasoning (Garlic powder, Onion Powder, Salt, Oregano, Black Pepper, Turmeric, Cumin), Rice Bran Oil, American Cheese",
-              "allergens": [
-                "Milk",
-                "Wheat"
-              ]
+              "title": "Pickled Carrot & Cabbage SALAD",
+              "description": "Mustard, Fried Garbanzo, Napa cabbage, red onion, pickled carrots, cilantro, poppy seeds, olive oil, agave, lemon zest, salt, pepper",
+              "allergens": []
             }
           ],
           "inService": true
@@ -1815,7 +1809,7 @@
           "id": "sweet-spot",
           "name": "Sweet Spot",
           "tagline": "A little something sweet to finish",
-          "hero": "Sweet Eat",
+          "hero": "Snowflake Sugar Cookies",
           "heroAllergens": [],
           "dishes": [
             {
@@ -1824,17 +1818,11 @@
               "allergens": []
             },
             {
-              "title": "SWEET EAT",
-              "description": "",
-              "allergens": []
-            },
-            {
-              "title": "Cranberry Orange Muffins",
-              "description": "Milk, rice bran oil, egg, yogurt, flour, sugar, baking powder, salt, nutmeg, orange zest, cranberries, white chocolate chips, coarse sugar",
+              "title": "Snowflake Sugar Cookies",
+              "description": "Flour, baking powder, salt, butter, sugar, eggs, vanilla extract",
               "allergens": [
                 "Egg",
                 "Milk",
-                "Soy",
                 "Wheat"
               ]
             }
@@ -1846,11 +1834,11 @@
         "inService": true,
         "name": "Hot Hands",
         "tagline": "Breakfast",
-        "hero": "Breakfast Baguette with Pesto, Egg, Swiss Cheese",
+        "hero": "Breakfast Baguette with Pork, Egg, & Cheese",
         "dishes": [
           {
             "title": "Breakfast Baguette with Pork, Cheese & Egg",
-            "description": "Baguette, liquid egg*, butter, salt, pepper, cheddar cheese, Salami (pork), Potato",
+            "description": "Baguette, liquid egg*, butter, salt, pepper, cheddar cheese, Salami (pork), Potato, Spicy Aioli (Vegan Mayonnaise*, Paprika, salt, pepper, cayenne, chipotle)",
             "allergens": [
               "Egg",
               "Milk",
@@ -1859,9 +1847,10 @@
             ]
           },
           {
-            "title": "Breakfast baguette with \"Tofu Egg\" & Cheese",
-            "description": "Baguette ,Tofu, butter, salt, pepper, Cheddar cheese, potato",
+            "title": "Breakfast baguette with Egg, Tofu & Cheese",
+            "description": "Baguette ,Tofu, butter, salt, pepper, Cheddar cheese, potato, egg, Spicy Aioli (Vegan Mayonnaise*, Paprika, salt, pepper, cayenne, chipotle)",
             "allergens": [
+              "Egg",
               "Milk",
               "Soy",
               "Wheat"
@@ -2207,7 +2196,7 @@
           "id": "sweet-spot",
           "name": "Sweet Spot",
           "tagline": "A little something sweet to finish",
-          "hero": "Sweet Eat",
+          "hero": "Pfeffernüsse",
           "heroAllergens": [],
           "dishes": [
             {
@@ -2216,7 +2205,7 @@
               "allergens": []
             },
             {
-              "title": "SWEET EAT",
+              "title": "Pfeffernüsse",
               "description": "",
               "allergens": []
             }
