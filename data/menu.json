@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T21:15:01.633Z",
+  "generatedAt": "2026-12-18T15:47:17.603Z",
   "weekLabel": "Week of 14 December",
   "surveyUrl": "https://cxmresponse.omnixm.com/#/response?q=%26%25$%2Fsid232974%26%25$%2F%3D6399%3DRestaurant%3Dfalse%3D0%3D0%3D0%3DWebLink%3D0",
   "sources": [
@@ -1889,18 +1889,18 @@
               "allergens": []
             },
             {
-              "title": "VEGAN SOUP",
+              "title": "CREAMY MUSHROOM  SOUP",
               "description": "",
-              "allergens": []
-            },
-            {
-              "title": "BROCCOLI",
-              "description": "broccoli, olive oil, salt, pepper",
               "allergens": []
             },
             {
               "title": "Lentil Salad",
               "description": "lentils, apple, celery, parsley, olive oil, lemon juice, herbs, toasted Pepitas, salt, pepper",
+              "allergens": []
+            },
+            {
+              "title": "BROCCOLI",
+              "description": "broccoli, olive oil, salt, pepper",
               "allergens": []
             }
           ],
