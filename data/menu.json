@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T15:47:17.603Z",
+  "generatedAt": "2026-12-18T21:09:58.054Z",
   "weekLabel": "Week of 14 December",
   "surveyUrl": "https://cxmresponse.omnixm.com/#/response?q=%26%25$%2Fsid232974%26%25$%2F%3D6399%3DRestaurant%3Dfalse%3D0%3D0%3D0%3DWebLink%3D0",
   "sources": [
@@ -1879,18 +1879,8 @@
           "heroAllergens": [],
           "dishes": [
             {
-              "title": "ROASTED MUSHROOMS",
-              "description": "mushrooms, olive oil, salt",
-              "allergens": []
-            },
-            {
               "title": "GRILLED CHICKEN BREAST",
               "description": "chicken breast, kosher salt, Olive oil, Pepper",
-              "allergens": []
-            },
-            {
-              "title": "CREAMY MUSHROOM  SOUP",
-              "description": "",
               "allergens": []
             },
             {
@@ -1899,8 +1889,18 @@
               "allergens": []
             },
             {
-              "title": "BROCCOLI",
+              "title": "ROASTED MUSHROOMS",
+              "description": "mushrooms, olive oil, salt",
+              "allergens": []
+            },
+            {
+              "title": "Steamed BROCCOLI",
               "description": "broccoli, olive oil, salt, pepper",
+              "allergens": []
+            },
+            {
+              "title": "CREAMY MUSHROOM  SOUP",
+              "description": "Button Mushroom, dried shiitake mushrooms, mushroom seasoning, oat milk, herbs, salt, pepper, olive oil, garlic",
               "allergens": []
             }
           ],
@@ -1915,12 +1915,12 @@
           "dishes": [
             {
               "title": "CUCUMBER SALAD",
-              "description": "Cucumber, Dill, Garlic, Vinegar, Salt",
+              "description": "Cucumber, Dill, Garlic, Vinegar, Salt, olive oil",
               "allergens": []
             },
             {
-              "title": "EGG NOODLES*",
-              "description": "",
+              "title": "EGG NOODLES",
+              "description": "egg noodles, rice bran oil",
               "allergens": [
                 "Egg",
                 "Wheat"
@@ -1928,7 +1928,7 @@
             },
             {
               "title": "CHICKEN PAPRIKASH",
-              "description": "Chicken Thigh, rice bran oil, Paprika, Bell Pepper, Salt, Pepper, Butter, Onion, Garlic, Flour, Paprika, Crushed Tomatoes, Chicken Drippings, Salt, Pepper, Sour Cream, Parsley, Paprika",
+              "description": "Chicken Thigh, rice bran oil, Paprika, Bell Pepper, Butter, Onion, Garlic, Flour, Crushed Tomatoes, Chicken Drippings, Salt, Pepper, Sour Cream, Parsley, smoked paprika",
               "allergens": [
                 "Milk",
                 "Wheat"
@@ -1936,7 +1936,7 @@
             },
             {
               "title": "Tofu PAPRIKASH",
-              "description": "Tofu, rice bran oil, Paprika, bell pepper, salt, pepper, vegan butter, onion, garlic, flour, crushed tomatoes, vegetable stock, oat milk, parsley, paprika",
+              "description": "Tofu, rice bran oil, bell pepper, salt, pepper, vegan butter*, onion, garlic, flour, crushed tomatoes, vegetable stock, oat milk, parsley, paprika",
               "allergens": [
                 "Soy",
                 "Wheat"
@@ -1944,7 +1944,7 @@
             },
             {
               "title": "Braised CABBAGE",
-              "description": "Green Cabbage, Golden Raisin, Onion, Garlic, Sugar, Champagne Vinegar, Salt, White Pepper, Rice Bran Oil, parsley.",
+              "description": "Green Cabbage, Golden Raisin, Onion, Garlic, Sugar, Champagne Vinegar, Salt, White Pepper, Rice Bran Oil, parsley",
               "allergens": []
             },
             {
@@ -2151,10 +2151,12 @@
               "allergens": []
             },
             {
-              "title": "Roasted Eggplant Salad",
-              "description": "Eggplant, Garlic, Ginger, Mint, Cilantro, Vinegar, Salt, Rice Bran Oil, Green Chili, Vegan Oyster Sauce*, Sugar, Black Pepper",
+              "title": "Roasted Sesame Eggplant Salad",
+              "description": "Eggplant, Garlic, Ginger, Mint, Cilantro, Vinegar, Salt, Rice Bran Oil, Green Chili, Hoisin*, Sugar, Black Pepper",
               "allergens": [
-                "Soy"
+                "Sesame",
+                "Soy",
+                "Wheat"
               ]
             },
             {
@@ -2188,6 +2190,11 @@
               "title": "PINEAPPLE",
               "description": "pineapple",
               "allergens": []
+            },
+            {
+              "title": "ROASTED CAULIFLOWER",
+              "description": "roasted cauliflower, brown sugar, salt, cayenne, Rice Bran Oil, Cane vinegar",
+              "allergens": []
             }
           ],
           "inService": true
@@ -2206,8 +2213,12 @@
             },
             {
               "title": "Pfeffernüsse",
-              "description": "",
-              "allergens": []
+              "description": "flour, baking soda, salt, cinnamon, cloves, allspice, ginger, cardamom, white pepper, brown sugar, honey, butter, heavy cream, egg, powdered sugar",
+              "allergens": [
+                "Egg",
+                "Milk",
+                "Wheat"
+              ]
             }
           ],
           "inService": true
