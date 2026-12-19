@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-18T21:09:58.054Z",
-  "weekLabel": "Week of 14 December",
+  "generatedAt": "2026-12-19T21:17:56.564Z",
+  "weekLabel": "Week of 21 December",
   "surveyUrl": "https://cxmresponse.omnixm.com/#/response?q=%26%25$%2Fsid232974%26%25$%2F%3D6399%3DRestaurant%3Dfalse%3D0%3D0%3D0%3DWebLink%3D0",
   "sources": [
     {
@@ -42,878 +42,7 @@
   "days": [
     {
       "day": "Monday",
-      "date": "Dec 14, 2026",
-      "stations": [
-        {
-          "id": "pure",
-          "name": "Pure",
-          "tagline": "Clean, vibrant, plant-forward",
-          "hero": "Mediterranean Pork Loin",
-          "heroAllergens": [],
-          "dishes": [
-            {
-              "title": "Mediterranean PORK LOIN",
-              "description": "Pork Loin, Parsley, Rosemary, Oregano, Salt, Olive Oil, Garlic",
-              "allergens": []
-            },
-            {
-              "title": "CAULIFLOWER STEAK",
-              "description": "cauliflower, salt, black pepper, Olive Oil",
-              "allergens": []
-            },
-            {
-              "title": "QUINOA",
-              "description": "Quinoa, Water",
-              "allergens": []
-            },
-            {
-              "title": "Steamed ZUCCHINI",
-              "description": "zucchini",
-              "allergens": []
-            },
-            {
-              "title": "Cauliflower Veloute",
-              "description": "cauliflower, olive oil, salt, pepper, garlic confit, rice bran oil, crispy garlic, oat milk",
-              "allergens": []
-            }
-          ],
-          "inService": true
-        },
-        {
-          "id": "rotating-plate",
-          "name": "Rotating Plate",
-          "tagline": "A new chef's special every day",
-          "hero": "Chicken Marbella",
-          "heroAllergens": [],
-          "dishes": [
-            {
-              "title": "CHICKEN MARBELLA (contains alcohol)",
-              "description": "Chicken Thigh, Red Onion, Olive, Dried Apricot, Oregano, Parsley, Garlic, White Wine, Golden Raisin, lemon juice, Rice Bran Oil, Salt, Pepper, Chicken stock **Contains Alcohol**",
-              "allergens": []
-            },
-            {
-              "title": "Chickpea & Vegetable Tagine",
-              "description": "Onion, Bell Pepper, Zucchini, Garbanzo Beans, Cauliflower, Lemon Juice, Sumac, Oregano, Coriander, Vegetable stock, Parsley, Mint, Extra Virgin Olive oil, Rice Bran Oil, Salt, Pepper",
-              "allergens": []
-            },
-            {
-              "title": "RICE PILAF",
-              "description": "rice, peppers, onions, garlic, parsley, salt, pepper, olive oil, vegetable stock, orzo pasta",
-              "allergens": [
-                "Wheat"
-              ]
-            },
-            {
-              "title": "Roasted Carrot Salad",
-              "description": "carrots, golden raisins, apricots, sunflower seeds, coriander, extra virgin olive oil, salt, pepper, agave, lemon juice, arugula",
-              "allergens": []
-            }
-          ],
-          "inService": true
-        },
-        {
-          "id": "wok-n-tandoor",
-          "name": "Wok N' Tandoor",
-          "tagline": "Asian wok and Indian tandoor classics",
-          "hero": "Chicken Malay",
-          "heroAllergens": [],
-          "dishes": [
-            {
-              "title": "Halal Cashew CHICKEN MALAY",
-              "description": "Halal Chicken Thigh, Rice bran oil, Cashew, Poppy seed, green chili, american cheese, cheese curd, kasuri methi*, white pepper, heavy cream, salt, ginger, garlic, onions",
-              "allergens": [
-                "Milk",
-                "Tree nuts (cashew)"
-              ]
-            },
-            {
-              "title": "CHANA MASALA",
-              "description": "Black Chickpeas, Rice Bran Oil, Salt, Pepper, Ginger, Garlic, Coriander seeds, Tomatoes, Cumin Seeds, Kashmiri Red Chili, Clove, Green Cardamom, Black Cardamom, Fennel seed, Bay Leaf, Cinnamon Sticks",
-              "allergens": []
-            },
-            {
-              "title": "Turmeric Basmati Rice",
-              "description": "basmati rice, turmeric",
-              "allergens": []
-            },
-            {
-              "title": "Garlic Broccoli",
-              "description": "Broccolini, garlic, salt, pepper, rice bran oil",
-              "allergens": []
-            },
-            {
-              "title": "Garlic Butter Naan",
-              "description": "garlic, parsley, butter, naan*",
-              "allergens": [
-                "Egg",
-                "Milk",
-                "Soy",
-                "Wheat"
-              ]
-            },
-            {
-              "title": "CILANTRO CHUTNEY",
-              "description": "Cilantro, Chili, Ginger, Garlic, Yogurt, Salt, Lemon Juice",
-              "allergens": [
-                "Milk"
-              ]
-            },
-            {
-              "title": "Lemon",
-              "description": "lemon",
-              "allergens": []
-            },
-            {
-              "title": "Cilantro",
-              "description": "cilantro",
-              "allergens": []
-            }
-          ],
-          "inService": true
-        },
-        {
-          "id": "hot-hands",
-          "name": "Hot Hands",
-          "tagline": "Sandwiches, pizzas, and other handhelds",
-          "hero": "",
-          "heroAllergens": [],
-          "dishes": [],
-          "inService": false
-        },
-        {
-          "id": "wrap-culture",
-          "name": "Wrap Culture",
-          "tagline": "Hand-rolled wraps from around the globe",
-          "hero": "Adobo You Love Me and Tofu-ll Manila",
-          "heroAllergens": [],
-          "dishes": [
-            {
-              "title": "Adobo You Love Me",
-              "description": "English cucumber, red onion, shredded carrots, scallions, cilantro, toasted garlic, Filipino adobo dressing",
-              "allergens": [
-                "Soy"
-              ]
-            },
-            {
-              "title": "Tofu-ll Manila",
-              "description": "Romaine, tofu, sweet potato, roasted eggplant salad, carrots, pineapple, toasted coconut, creamy coconut lime dressing",
-              "allergens": [
-                "Soy"
-              ]
-            },
-            {
-              "title": "Mixed greens",
-              "description": "",
-              "allergens": []
-            },
-            {
-              "title": "FLOUR TORTILLA (12\")",
-              "description": "flour tortillas",
-              "allergens": [
-                "Wheat"
-              ]
-            },
-            {
-              "title": "ROMAINE",
-              "description": "Romaine",
-              "allergens": []
-            },
-            {
-              "title": "Baked Sweet Potato",
-              "description": "sweet potato, brown sugar, salt, cayenne, Rice Bran Oil, Cane vinegar",
-              "allergens": []
-            },
-            {
-              "title": "Roasted Eggplant Salad",
-              "description": "Eggplant, Garlic, Ginger, Mint, Cilantro, Vinegar, Salt, Rice Bran Oil, Green Chili, Vegan Oyster Sauce*, Sugar, Black Pepper",
-              "allergens": [
-                "Soy"
-              ]
-            },
-            {
-              "title": "CUCUMBER",
-              "description": "Cucumber",
-              "allergens": []
-            },
-            {
-              "title": "CARROTS",
-              "description": "Carrots",
-              "allergens": []
-            },
-            {
-              "title": "TOMATOES",
-              "description": "Tomatoes",
-              "allergens": []
-            },
-            {
-              "title": "CORN",
-              "description": "corn, salt, rice bran oil",
-              "allergens": []
-            },
-            {
-              "title": "RADISH",
-              "description": "Radish",
-              "allergens": []
-            },
-            {
-              "title": "PINEAPPLE",
-              "description": "pineapple",
-              "allergens": []
-            },
-            {
-              "title": "GRILLED CHICKEN",
-              "description": "Chicken Breast, Rice bran Oil, Garlic, Parsley, Lemon Juice, Bay Leaf, dill, oregano, thyme, rosemary",
-              "allergens": []
-            },
-            {
-              "title": "HERB TOFU",
-              "description": "tofu, parsley, onion, rice bran oil",
-              "allergens": [
-                "Soy"
-              ]
-            },
-            {
-              "title": "HARD BOILED EGGS",
-              "description": "Egg",
-              "allergens": [
-                "Egg"
-              ]
-            },
-            {
-              "title": "Chicken Inasal",
-              "description": "Chicken, Ginger, Garlic, Lemongrass, Black pepper, Orange, Brown Sugar, Vinegar, Salt, Tamari, Gochugaru, Rice bran Oil",
-              "allergens": [
-                "Soy"
-              ]
-            },
-            {
-              "title": "PARMESAN",
-              "description": "Parmesan Cheese",
-              "allergens": [
-                "Milk"
-              ]
-            },
-            {
-              "title": "MOZZARELLA",
-              "description": "mozzarella cheese",
-              "allergens": [
-                "Milk"
-              ]
-            },
-            {
-              "title": "Gouda",
-              "description": "Gouda Cheese",
-              "allergens": [
-                "Milk"
-              ]
-            },
-            {
-              "title": "PICKLED RED ONION",
-              "description": "red onion, vinegar, salt, sugar, water, pickling spice*",
-              "allergens": []
-            },
-            {
-              "title": "MAMA LIL'S PEPPERS",
-              "description": "Mama Lil's Peppers",
-              "allergens": []
-            },
-            {
-              "title": "PEPPERONCINI",
-              "description": "Pepperoncini",
-              "allergens": []
-            },
-            {
-              "title": "Toasted Coconut",
-              "description": "coconut",
-              "allergens": []
-            },
-            {
-              "title": "BALSAMIC Vinaigrette",
-              "description": "Dijon mustard*, balsamic vinegar, olive oil, rice bran oil, agave, garlic, salt, black pepper",
-              "allergens": []
-            },
-            {
-              "title": "VEGAN RANCH DRESSING",
-              "description": "vegan mayonnaise*, garlic powder, onion powder, parsley, chives, dill, lemon juice, salt, pepper",
-              "allergens": [
-                "Soy"
-              ]
-            },
-            {
-              "title": "Caesar Dressing",
-              "description": "Anchovy, Lemon, Mayonnaise*, Dijon mustard*, Black Pepper, sour cream*",
-              "allergens": [
-                "Egg",
-                "Fish",
-                "Milk",
-                "Soy"
-              ]
-            },
-            {
-              "title": "Filipino Adobo Dressing",
-              "description": "Rice bran oil, Cane vinegar, Tamari, Water, Brown sugar, Garlic, Bay Leaf, Black Pepper",
-              "allergens": [
-                "Soy"
-              ]
-            },
-            {
-              "title": "Creamy Coconut Lime Dressing",
-              "description": "Lime Juice, coconut milk, cane vinegar, agave, ginger, garlic, salt, white pepper",
-              "allergens": []
-            },
-            {
-              "title": "CROUTON",
-              "description": "bread, olive oil, rice bran oil, onion powder, garlic powder, salt, pepper, dried basil, paprika, cayenne",
-              "allergens": [
-                "Wheat"
-              ]
-            },
-            {
-              "title": "Greens",
-              "description": "",
-              "allergens": []
-            },
-            {
-              "title": "Assorted Cheeses",
-              "description": "",
-              "allergens": [
-                "Milk"
-              ]
-            },
-            {
-              "title": "Assorted Toppings",
-              "description": "",
-              "allergens": [
-                "Milk",
-                "Soy",
-                "Tree nuts (almond)",
-                "Tree nuts (walnut)",
-                "Wheat"
-              ]
-            },
-            {
-              "title": "Assorted Veggies",
-              "description": "",
-              "allergens": []
-            }
-          ],
-          "inService": true
-        },
-        {
-          "id": "sweet-spot",
-          "name": "Sweet Spot",
-          "tagline": "A little something sweet to finish",
-          "hero": "Double Chocolate Chip Cookies",
-          "heroAllergens": [],
-          "dishes": [
-            {
-              "title": "FRUIT",
-              "description": "",
-              "allergens": []
-            },
-            {
-              "title": "Double Chocolate Chip Cookies",
-              "description": "Double Chocolate Chip Cookies*",
-              "allergens": [
-                "Egg",
-                "Milk",
-                "Soy",
-                "Wheat"
-              ]
-            }
-          ],
-          "inService": true
-        }
-      ],
-      "breakfast": {
-        "inService": true,
-        "name": "Hot Hands",
-        "tagline": "Breakfast",
-        "hero": "Farmers Skillet",
-        "dishes": [
-          {
-            "title": "Farmers Skillet",
-            "description": "Egg, Onion, Bell Pepper, Potato, Turkey Sausage, Mushrooms, Rice bran Oil, Salt, Pepper, green onion, Kale",
-            "allergens": [
-              "Egg"
-            ]
-          },
-          {
-            "title": "Farmers Vegan Skillet",
-            "description": "Tofu, Onion, Bell Pepper, Potato, Mushrooms, Green Onion, Rice bran Oil, Salt, Pepper, Kale",
-            "allergens": [
-              "Soy"
-            ]
-          }
-        ],
-        "sourceUrl": "https://snowflake.sifted.co/bellevue/meals"
-      }
-    },
-    {
-      "day": "Tuesday",
-      "date": "Dec 15, 2026",
-      "stations": [
-        {
-          "id": "pure",
-          "name": "Pure",
-          "tagline": "Clean, vibrant, plant-forward",
-          "hero": "Smoked Chicken",
-          "heroAllergens": [],
-          "dishes": [
-            {
-              "title": "SMOKED CHICKEN THIGHS",
-              "description": "chicken, wood chips, salt, pepper, olive oil",
-              "allergens": []
-            },
-            {
-              "title": "HERB TOFU",
-              "description": "tofu, parsley, olive oil, salt, pepper",
-              "allergens": [
-                "Soy"
-              ]
-            },
-            {
-              "title": "BROWN RICE",
-              "description": "brown rice, water, salt",
-              "allergens": []
-            },
-            {
-              "title": "STEAMED CARROTS",
-              "description": "carrots",
-              "allergens": []
-            },
-            {
-              "title": "ROASTED VEGETABLE  SOUP",
-              "description": "veg stock, garlic, herbs, zucchini, cauliflower, olive oil, salt, pepper",
-              "allergens": []
-            }
-          ],
-          "inService": true
-        },
-        {
-          "id": "rotating-plate",
-          "name": "Rotating Plate",
-          "tagline": "A new chef's special every day",
-          "hero": "Fajita Bowl",
-          "heroAllergens": [],
-          "dishes": [
-            {
-              "title": "Chicken Fajita",
-              "description": "Chicken, Onion, Bell Pepper, Garlic, Cumin, Tajin, Lime Juice, Salt, Pepper, Parika, Guajillo Chili, Rice bran Oil,",
-              "allergens": []
-            },
-            {
-              "title": "Roasted Fajita Mushroom Bowl",
-              "description": "mushroom, chipotle, tajin, salt, pepper, paprika, lime juice",
-              "allergens": []
-            },
-            {
-              "title": "TORTILLA Chips",
-              "description": "Corn Tortilla, Rice Bran Oil, Salt",
-              "allergens": []
-            },
-            {
-              "title": "Romaine lettuce",
-              "description": "lettuce",
-              "allergens": []
-            },
-            {
-              "title": "PICO",
-              "description": "tomato, onion, cumin, cilantro, lime juice, lime zest, jalapeno, salt",
-              "allergens": []
-            },
-            {
-              "title": "Radish",
-              "description": "Radish",
-              "allergens": []
-            },
-            {
-              "title": "Jalapeno",
-              "description": "jalapeno",
-              "allergens": []
-            },
-            {
-              "title": "Queso Fundido",
-              "description": "Pasilla Pepper, Garlic, Cumin, Whole milk, Monterey Jack Cheese, American Cheese, Evaporated Milk, Salt, Pepper, Rice Bran Oil",
-              "allergens": [
-                "Milk"
-              ]
-            },
-            {
-              "title": "SOUR CREAM",
-              "description": "sour cream",
-              "allergens": [
-                "Milk"
-              ]
-            }
-          ],
-          "inService": true
-        },
-        {
-          "id": "wok-n-tandoor",
-          "name": "Wok N' Tandoor",
-          "tagline": "Asian wok and Indian tandoor classics",
-          "hero": "Spicy and Tangy Goan Chicken",
-          "heroAllergens": [],
-          "dishes": [
-            {
-              "title": "Spicy and Tangy Goan Chicken",
-              "description": "Chicken Thigh, Onion, Tomato, Garlic, Ginger, Cumin, Coriander, Carrot, Potato, Peas, Black Pepper, Green Chili, Salt, Lemon Juice, Rice Bran Oil, cilantro",
-              "allergens": []
-            },
-            {
-              "title": "Spicy Goan Tofu",
-              "description": "Tofu, Onion, Tomato, Garlic, Ginger, Cumin, Coriander, Carrot, Potato, Peas, Black Pepper, Green Chili, Salt, Lemon Juice, Rice Bran Oil, Cinnamon, Turmeric, Chinese Chilis, Jaggery, Vinegar, cilantro",
-              "allergens": [
-                "Soy"
-              ]
-            },
-            {
-              "title": "Basmati Rice",
-              "description": "basmati rice, water",
-              "allergens": []
-            },
-            {
-              "title": "Sweet Potato Sabzi",
-              "description": "Broccoli, Garlic, Ginger, Sweet Potato, Cumin, Turmeric, Salt, Nigella Seeds, Rice Bran Oil, Kashmiri Chili Powder, Tomato, Tamarind, Coconut Milk, Coconut Flakes",
-              "allergens": []
-            },
-            {
-              "title": "Bread Pakora",
-              "description": "white bread, Salt, Chickpea Flour, water, Rice Bran Oil, methi, turmeric, chili flakes, garam masala",
-              "allergens": [
-                "Wheat"
-              ]
-            }
-          ],
-          "inService": true
-        },
-        {
-          "id": "hot-hands",
-          "name": "Hot Hands",
-          "tagline": "Sandwiches, pizzas, and other handhelds",
-          "hero": "Turkey & Avocado Burrito",
-          "heroAllergens": [],
-          "dishes": [
-            {
-              "title": "Turkey, Bacon & Avocado Burrito",
-              "description": "Turkey*, Onion, Bell Pepper, Jasmine Rice, Cumin, Paprika, Onion, Garlic, Rice Bran Oil, Avocado, Cheddar Cheese, bacon, olive oil, rice bran oil, jalapeno",
-              "allergens": [
-                "Milk",
-                "Wheat"
-              ]
-            },
-            {
-              "title": "Sweet Potato & Avocado Burrito",
-              "description": "sweet potato, avocado, Bell Pepper, Jasmine Rice, Cumin, Paprika, Onion, Garlic, Rice Bran Oil, Avocado, Cheddar Cheese, jalapeno, olive oil",
-              "allergens": [
-                "Milk",
-                "Wheat"
-              ]
-            },
-            {
-              "title": "ONION RINGS*",
-              "description": "",
-              "allergens": [
-                "Egg",
-                "Milk",
-                "Wheat"
-              ]
-            },
-            {
-              "title": "FRENCH FRIES*",
-              "description": "",
-              "allergens": []
-            },
-            {
-              "title": "Charred Corn Salad",
-              "description": "Corn, Black Bean, Onion, Garlic, Rice Bran Oil, Cumin, Paprika, Oregano, Cilantro, Tomato, Olive oil, Lime Juice, Salt, Pepper",
-              "allergens": []
-            },
-            {
-              "title": "LIME CREMA",
-              "description": "Lime Juice, Lime Zest, Sour Cream, Salt",
-              "allergens": [
-                "Milk"
-              ]
-            }
-          ],
-          "inService": true
-        },
-        {
-          "id": "wrap-culture",
-          "name": "Wrap Culture",
-          "tagline": "Hand-rolled wraps from around the globe",
-          "hero": "Adobo You Love Me and Tofu-ll Manila",
-          "heroAllergens": [],
-          "dishes": [
-            {
-              "title": "Mixed greens",
-              "description": "",
-              "allergens": []
-            },
-            {
-              "title": "ROMAINE",
-              "description": "Romaine",
-              "allergens": []
-            },
-            {
-              "title": "BALSAMIC Vinaigrette",
-              "description": "Dijon mustard*, balsamic vinegar, olive oil, rice bran oil, agave, garlic, salt, black pepper",
-              "allergens": []
-            },
-            {
-              "title": "Caesar Dressing",
-              "description": "Anchovy, Lemon, Mayonnaise*, Dijon mustard*, Black Pepper, sour cream*",
-              "allergens": [
-                "Egg",
-                "Fish",
-                "Milk",
-                "Soy"
-              ]
-            },
-            {
-              "title": "VEGAN RANCH DRESSING",
-              "description": "vegan mayonnaise*, garlic powder, onion powder, parsley, chives, dill, lemon juice, salt, pepper",
-              "allergens": [
-                "Soy"
-              ]
-            },
-            {
-              "title": "Adobo You Love Me",
-              "description": "English cucumber, red onion, shredded carrots, scallions, cilantro, toasted garlic, Filipino adobo dressing.",
-              "allergens": []
-            },
-            {
-              "title": "Baked Sweet Potato",
-              "description": "sweet potato, brown sugar, salt, cayenne, Rice Bran Oil, Cane vinegar",
-              "allergens": []
-            },
-            {
-              "title": "FLOUR TORTILLA (12\")",
-              "description": "flour tortillas",
-              "allergens": [
-                "Wheat"
-              ]
-            },
-            {
-              "title": "Tofu-ll Manila",
-              "description": "Romaine, tofu, sweet potato, roasted eggplant salad, carrots, pineapple, toasted coconut, creamy coconut lime dressing",
-              "allergens": [
-                "Soy"
-              ]
-            },
-            {
-              "title": "Greens",
-              "description": "",
-              "allergens": []
-            },
-            {
-              "title": "HERB TOFU",
-              "description": "tofu, parsley, onion, rice bran oil",
-              "allergens": [
-                "Soy"
-              ]
-            },
-            {
-              "title": "Assorted Cheeses",
-              "description": "",
-              "allergens": [
-                "Milk"
-              ]
-            },
-            {
-              "title": "Assorted Toppings",
-              "description": "",
-              "allergens": [
-                "Milk",
-                "Soy",
-                "Tree nuts (almond)",
-                "Tree nuts (walnut)",
-                "Wheat"
-              ]
-            },
-            {
-              "title": "Assorted Veggies",
-              "description": "",
-              "allergens": []
-            },
-            {
-              "title": "CARROTS",
-              "description": "",
-              "allergens": []
-            },
-            {
-              "title": "Chicken Inasal",
-              "description": "Chicken, Ginger, Garlic, Lemongrass, Black pepper, Orange, Brown Sugar, Vinegar, Salt, Tamari, Gochugaru, Rice bran Oil",
-              "allergens": [
-                "Soy"
-              ]
-            },
-            {
-              "title": "CORN",
-              "description": "corn, salt, rice bran oil",
-              "allergens": []
-            },
-            {
-              "title": "CROUTON",
-              "description": "bread, olive oil, rice bran oil, onion powder, garlic powder, salt, pepper, dried basil, paprika, cayenne",
-              "allergens": [
-                "Wheat"
-              ]
-            },
-            {
-              "title": "CUCUMBER",
-              "description": "",
-              "allergens": []
-            },
-            {
-              "title": "Gouda",
-              "description": "Gouda Cheese",
-              "allergens": [
-                "Milk"
-              ]
-            },
-            {
-              "title": "GRILLED CHICKEN",
-              "description": "Chicken Breast, Rice bran Oil, Garlic, Parsley, Lemon Juice, Bay Leaf, dill, oregano, thyme, rosemary",
-              "allergens": []
-            },
-            {
-              "title": "HARD BOILED EGGS",
-              "description": "Egg",
-              "allergens": [
-                "Egg"
-              ]
-            },
-            {
-              "title": "MOZZARELLA",
-              "description": "mozzarella cheese",
-              "allergens": [
-                "Milk"
-              ]
-            },
-            {
-              "title": "PARMESAN",
-              "description": "Parmesan Cheese",
-              "allergens": [
-                "Milk"
-              ]
-            },
-            {
-              "title": "PEPPERONCINI",
-              "description": "Pepperoncini",
-              "allergens": []
-            },
-            {
-              "title": "PICKLED RED ONION",
-              "description": "red onion, vinegar, salt, sugar, water, pickling spice*",
-              "allergens": []
-            },
-            {
-              "title": "RADISH",
-              "description": "Radish",
-              "allergens": []
-            },
-            {
-              "title": "Roasted Eggplant Salad",
-              "description": "Eggplant, Garlic, Ginger, Mint, Cilantro, Vinegar, Salt, Rice Bran Oil, Green Chili, Vegan Oyster Sauce*, Sugar, Black Pepper",
-              "allergens": [
-                "Soy"
-              ]
-            },
-            {
-              "title": "Toasted Coconut",
-              "description": "coconut",
-              "allergens": []
-            },
-            {
-              "title": "TOMATOES",
-              "description": "",
-              "allergens": []
-            },
-            {
-              "title": "Creamy Coconut Lime Dressing",
-              "description": "Lime Juice, coconut milk, cane vinegar, agave, ginger, garlic, salt, white pepper",
-              "allergens": []
-            },
-            {
-              "title": "Filipino Adobo Dressing",
-              "description": "Rice bran oil, Cane vinegar, Tamari, Water, Brown sugar, Garlic, Bay Leaf, Black Pepper",
-              "allergens": [
-                "Soy"
-              ]
-            },
-            {
-              "title": "MAMA LIL'S PEPPERS",
-              "description": "Mama Lil's Peppers",
-              "allergens": []
-            },
-            {
-              "title": "PINEAPPLE",
-              "description": "pineapple",
-              "allergens": []
-            }
-          ],
-          "inService": true
-        },
-        {
-          "id": "sweet-spot",
-          "name": "Sweet Spot",
-          "tagline": "A little something sweet to finish",
-          "hero": "White Chocolate Peppermint Rice Krispy Treats",
-          "heroAllergens": [],
-          "dishes": [
-            {
-              "title": "FRUIT",
-              "description": "",
-              "allergens": []
-            },
-            {
-              "title": "White Chocolate Peppermint Rice Krispy Treats",
-              "description": "Rice Krispy Cereal, butter, marshmallows (may contain Animal Byproduct), salt, vanilla, white Chocolate, Peppermint extract, Peppermint Candies*",
-              "allergens": [
-                "Milk",
-                "Soy"
-              ]
-            }
-          ],
-          "inService": true
-        }
-      ],
-      "breakfast": {
-        "inService": true,
-        "name": "Hot Hands",
-        "tagline": "Breakfast",
-        "hero": "Sausage, Egg & Cheddar on Croissant",
-        "dishes": [
-          {
-            "title": "Sausage, EGG & CHEDDAR ON CROISSANT",
-            "description": "croissant*, Pork sausage, egg, cheddar",
-            "allergens": [
-              "Egg",
-              "Milk",
-              "Soy",
-              "Wheat"
-            ]
-          },
-          {
-            "title": "Egg and cheddar on Croissant",
-            "description": "Crossiant, egg, cheddar",
-            "allergens": [
-              "Egg",
-              "Milk",
-              "Soy",
-              "Wheat"
-            ]
-          }
-        ],
-        "sourceUrl": "https://snowflake.sifted.co/bellevue/meals"
-      }
-    },
-    {
-      "day": "Wednesday",
-      "date": "Dec 16, 2026",
+      "date": "Dec 21, 2026",
       "stations": [
         {
           "id": "pure",
@@ -924,34 +53,31 @@
           "dishes": [
             {
               "title": "ROASTED HERB CHICKEN",
-              "description": "Chicken, olive oil, salt, pepper,Thyme, Dill, Rosemary",
+              "description": "Chicken, olive oil, salt, pepper, herbs",
               "allergens": []
             },
             {
-              "title": "ROASTED TOFU",
-              "description": "tofu, olive oil, salt, pepper",
+              "title": "HERB ROASTED TOFU",
+              "description": "tofu, herbs, rice bran oil, salt, pepper",
               "allergens": [
                 "Soy"
               ]
             },
             {
-              "title": "BLACK BEANS",
-              "description": "black beans, olive oil, salt, pepper, lemon juice, parsley",
+              "title": "COUSCOUS SALAD",
+              "description": "Couscous, Raisin, Red Onion, Mint, Parsley, Cumin, Coriander, Lemon Juice, Evoo, Salt, Sumac",
+              "allergens": [
+                "Wheat"
+              ]
+            },
+            {
+              "title": "BROCCOLI",
+              "description": "broccoli, olive oil, salt, pepper",
               "allergens": []
             },
             {
-              "title": "Curry Squash SOUP",
-              "description": "Butternut Squash, Apple Cider Reduction, olive oil, salt, pepper, vegetable stock, curry powder*, kashmiri chili powder, turmeric, Garam masala*, cornstarch",
-              "allergens": []
-            },
-            {
-              "title": "Steamed Green Peas",
-              "description": "peas",
-              "allergens": []
-            },
-            {
-              "title": "BLACK LENTILS",
-              "description": "black lentils, olive oil, salt, pepper, lemon juice, parsley",
+              "title": "VEGAN SOUP",
+              "description": "",
               "allergens": []
             }
           ],
@@ -961,59 +87,41 @@
           "id": "rotating-plate",
           "name": "Rotating Plate",
           "tagline": "A new chef's special every day",
-          "hero": "Pickle Brined Fried Chicken",
+          "hero": "Moo Shoo Pork Bowl",
           "heroAllergens": [],
           "dishes": [
             {
-              "title": "Baked Beans",
-              "description": "White Beans, molasses*, brown sugar, Dijon mustard*, ketchup*, tomato paste, apple cider vinegar, Vegan Worcestershire sauce*, black pepper, salt, onions",
+              "title": "Moo Shoo Pork Bowl",
+              "description": "ground pork, garlic, ginger, five spices, hoisin sauce, oyster sauce, sugar \nrice bran oil",
+              "allergens": [
+                "Shellfish (oyster)"
+              ]
+            },
+            {
+              "title": "Moo Shoo Tofu Bowl",
+              "description": "Tofu, garlic, ginger, five spices, hoisin sauce, vegan oyster sauce, sugar ,rice bran oil",
               "allergens": [
                 "Soy"
               ]
             },
             {
-              "title": "Swiss Chard",
-              "description": "Swiss Chard, Lemon Juice, Olive oil, Salt",
+              "title": "Jasmine Rice",
+              "description": "Jasmine Rice",
               "allergens": []
             },
             {
-              "title": "Pickle brined FRIED CHICKEN",
-              "description": "chicken thigh, buttermilk, salt, pepper, paprika, oregano, onion powder, garlic powder, flour, baking powder, cayenne, cornstarch, rice bran oil, Tapioca Starch",
+              "title": "Roasted Cabbage with Sweet & Sour Sauce",
+              "description": "cabbage, rice bran oil, garlic, salt, Tamari, sugar, vinegar, Cornstarch",
               "allergens": [
-                "Milk",
-                "Wheat"
-              ]
-            },
-            {
-              "title": "TOFU Steaks",
-              "description": "tofu, flour, cayenne, black pepper, salt, paprika, onion powder, garlic powder, egg, oat milk, panko",
-              "allergens": [
-                "Egg",
-                "Soy",
-                "Wheat"
-              ]
-            },
-            {
-              "title": "Alabama White Sauce",
-              "description": "mayonnaise , apple cider vinegar, horseradish, lemon juice, Vegan Worcestershire sauce*, Dijon mustard*, black pepper, salt, garlic powder, onion powder, cayenne pepper, honey",
-              "allergens": [
-                "Egg",
                 "Soy"
               ]
             },
             {
-              "title": "CORN BREAD",
-              "description": "Flour, Cornmeal, Buttermilk, Butter, Sugar, Salt, Baking powder, Eggs, baking soda, honey",
+              "title": "Scallion Soy Sauce",
+              "description": "Tamari, Sugar, Vinegar, Scallion",
               "allergens": [
-                "Egg",
-                "Milk",
-                "Wheat"
+                "Soy"
               ]
-            },
-            {
-              "title": "STEAMED GARLIC BROCCOLI",
-              "description": "broccoli, rice bran oil, garlic, salt, pepper",
-              "allergens": []
             }
           ],
           "inService": true
@@ -1022,102 +130,30 @@
           "id": "wok-n-tandoor",
           "name": "Wok N' Tandoor",
           "tagline": "Asian wok and Indian tandoor classics",
-          "hero": "Kerala Fish Moilee",
+          "hero": "",
           "heroAllergens": [],
-          "dishes": [
-            {
-              "title": "KERALA FISH MOILEE",
-              "description": "White fish, Coconut Milk, Onion, Garlic, Ginger, Green Chili, Tomato, Curry leaves, Salt, Kashmiri Chili Powder",
-              "allergens": [
-                "Fish"
-              ]
-            },
-            {
-              "title": "Kerala Shrimp",
-              "description": "Shrimp, Coconut Milk, Onion, Garlic, Ginger, Green Chili, Tomato, Curry leaves, Salt, Kashmiri Chili Powder",
-              "allergens": [
-                "Shellfish (shrimp)"
-              ]
-            },
-            {
-              "title": "KERALA KADALA CURRY",
-              "description": "Black Chickpeas, Coconut Milk, Onion, Garlic, Ginger, Green Chili, Tomato, Curry leaves, Salt, Kashmiri Chili Powder",
-              "allergens": []
-            },
-            {
-              "title": "Kerala Curry Sauce",
-              "description": "Coconut Milk, Onion, Garlic, Ginger, Green Chili, Tomato, Curry leaves, Salt, Kashmiri Chili Powder",
-              "allergens": []
-            },
-            {
-              "title": "BASMATI RICE",
-              "description": "basmati rice, water",
-              "allergens": []
-            },
-            {
-              "title": "SPICED Red Kuri Squash",
-              "description": "Red Kuri Squash, Mustard Seeds, Curry leaves, turmeric, Red Onion, Lemon, salt",
-              "allergens": []
-            },
-            {
-              "title": "CUCUMBER PACHADI",
-              "description": "Cucumbers, Yogurt, Mustard Seeds, Curry leaves, Rice Bran Oil, Salt, Mustard Oil",
-              "allergens": [
-                "Milk"
-              ]
-            }
-          ],
-          "inService": true
+          "dishes": [],
+          "inService": false
         },
         {
           "id": "hot-hands",
           "name": "Hot Hands",
           "tagline": "Sandwiches, pizzas, and other handhelds",
-          "hero": "White Bean and Pork Pizza",
+          "hero": "",
           "heroAllergens": [],
-          "dishes": [
-            {
-              "title": "White Bean and Pork Pizza",
-              "description": "Pizza dough (Flour, Barley Malt, Yeast, Olive Oil, Salt, Edison Bread Flour), white beans, salt, pepper, pork, mozzarella, onion, olive oil",
-              "allergens": [
-                "Milk",
-                "Wheat"
-              ]
-            },
-            {
-              "title": "Broccoli and Garlic Confit Pizza",
-              "description": "Pizza Dough (Flour, Barley Malt, Yeast, Olive Oil, Salt, Edison Bread Flour), broccoli, mozzarella, garlic, olive oil, salt, pepper",
-              "allergens": [
-                "Milk",
-                "Wheat"
-              ]
-            },
-            {
-              "title": "Pepperoni Pizza",
-              "description": "Pizza Dough (Flour, Barley Malt, Yeast, Olive Oil, Salt, Edison Bread Flour) Tomato Sauce (Crushed Tomato, Olive Oil, Onion, Garlic, Basil, Oregano, Salt, Pepper) Mozzarella Cheese, pepperoni",
-              "allergens": [
-                "Milk",
-                "Wheat"
-              ]
-            },
-            {
-              "title": "Chopped Salad",
-              "description": "Romaine lettuce, Red Cabbage, Garbanzo Bean, Roma Tomato, Cucumber, Pickled Red Onion, Pickling Spice, Pepperoncini Peppers, Red Wine Vinegar, Oregano, Basil, Onion Powder, Salt, Black Pepper, Olive Oil, Rice Bran Oil, Basil, jalapeno, garlic powder, garlic, cucumber, salt, pepper",
-              "allergens": []
-            }
-          ],
-          "inService": true
+          "dishes": [],
+          "inService": false
         },
         {
           "id": "wrap-culture",
           "name": "Wrap Culture",
           "tagline": "Hand-rolled wraps from around the globe",
-          "hero": "Adobo You Love Me and Tofu-ll Manila",
+          "hero": "Havana Good Time and Island Hopper",
           "heroAllergens": [],
           "dishes": [
             {
               "title": "Mixed greens",
-              "description": "",
+              "description": "mixed greens",
               "allergens": []
             },
             {
@@ -1126,9 +162,130 @@
               "allergens": []
             },
             {
-              "title": "BALSAMIC Vinaigrette",
-              "description": "Dijon mustard*, balsamic vinegar, olive oil, rice bran oil, agave, garlic, salt, black pepper",
+              "title": "FLOUR TORTILLA (12\")",
+              "description": "flour tortillas",
+              "allergens": [
+                "Wheat"
+              ]
+            },
+            {
+              "title": "BLACK BEANS",
+              "description": "black beans, olive oil, salt, pepper, red onion, cilantro, lime juice",
               "allergens": []
+            },
+            {
+              "title": "Caribbean Chicken Mojo",
+              "description": "chicken thighs, fresh orange juice, fresh lime juice, rice bran oil, garlic, salt, oregano, cumin, black pepper, allspice, extra virgin olive oil, cilantro, orange zest",
+              "allergens": []
+            },
+            {
+              "title": "HERB TOFU",
+              "description": "tofu, herbs, extra virgin olive oil",
+              "allergens": [
+                "Soy"
+              ]
+            },
+            {
+              "title": "BELL PEPPER",
+              "description": "bell peppers",
+              "allergens": []
+            },
+            {
+              "title": "CHEDDAR",
+              "description": "Cheddar cheese",
+              "allergens": [
+                "Milk"
+              ]
+            },
+            {
+              "title": "COJITA CHEESE",
+              "description": "Cotija cheese",
+              "allergens": [
+                "Milk"
+              ]
+            },
+            {
+              "title": "CORN",
+              "description": "corn, salt, rice bran oil",
+              "allergens": []
+            },
+            {
+              "title": "CUCUMBER",
+              "description": "cucumber",
+              "allergens": []
+            },
+            {
+              "title": "GRILLED CHICKEN",
+              "description": "Chicken Breast, Extra Virgin Olive Oil, Garlic, Parsley, bay leaf, herbs",
+              "allergens": []
+            },
+            {
+              "title": "HARD BOILED EGGS",
+              "description": "Egg",
+              "allergens": [
+                "Egg"
+              ]
+            },
+            {
+              "title": "HEARTS OF PALM SALAD",
+              "description": "Hearts of Palm, Red Onion, Shredded Carrots, Cilantro, Lime Juice, Tajin*, Salt, Pepper",
+              "allergens": []
+            },
+            {
+              "title": "PARMESAN",
+              "description": "Parmesan Cheese",
+              "allergens": [
+                "Milk"
+              ]
+            },
+            {
+              "title": "RED ONION",
+              "description": "red onion",
+              "allergens": []
+            },
+            {
+              "title": "TOMATOES",
+              "description": "tomatoes",
+              "allergens": []
+            },
+            {
+              "title": "MANGO",
+              "description": "Mango",
+              "allergens": []
+            },
+            {
+              "title": "PICKLED RED ONION",
+              "description": "red onion, vinegar, salt, sugar, water, pickling spice*",
+              "allergens": []
+            },
+            {
+              "title": "MAMA LIL'S PEPPERS",
+              "description": "Mama Lil's Peppers",
+              "allergens": []
+            },
+            {
+              "title": "PEPPERONCINI",
+              "description": "Pepperoncini peppers",
+              "allergens": []
+            },
+            {
+              "title": "CROUTON",
+              "description": "bread*, olive oil, rice bran oil, onion powder, garlic powder, salt, pepper, dried basil, paprika",
+              "allergens": [
+                "Wheat"
+              ]
+            },
+            {
+              "title": "Crispy Tortilla Chips",
+              "description": "Tortilla Chips*, Rice bran oil, Salt",
+              "allergens": []
+            },
+            {
+              "title": "VEGAN RANCH DRESSING",
+              "description": "vegan mayonnaise*, garlic powder, onion powder, parsley, chives, dill, lemon juice, salt, pepper",
+              "allergens": [
+                "Soy"
+              ]
             },
             {
               "title": "Caesar Dressing",
@@ -1141,32 +298,32 @@
               ]
             },
             {
-              "title": "VEGAN RANCH DRESSING",
-              "description": "vegan mayonnaise*, garlic powder, onion powder, parsley, chives, dill, lemon juice, salt, pepper",
-              "allergens": [
-                "Soy"
-              ]
-            },
-            {
-              "title": "Adobo You Love Me",
-              "description": "English cucumber, red onion, shredded carrots, scallions, cilantro, toasted garlic, Filipino adobo dressing.",
+              "title": "BALSAMIC Vinaigrette",
+              "description": "Dijon mustard*, balsamic vinegar, olive oil, rice bran oil, agave, garlic, salt, black pepper",
               "allergens": []
             },
             {
-              "title": "Baked Sweet Potato",
-              "description": "sweet potato, brown sugar, salt, cayenne, Rice Bran Oil, Cane vinegar",
+              "title": "Mojo Citrus Vinaigrette",
+              "description": "Orange, lime, garlic, and oregano, Dijon mustard*, Rice Bran Oil, Vinegar, Cumin, Pepper, Salt, Cilantro, agave",
               "allergens": []
             },
             {
-              "title": "FLOUR TORTILLA (12\")",
-              "description": "flour tortillas",
+              "title": "Cilantro Lime Crema",
+              "description": "Lime, Cilantro, Coriander, Salt, Pepper, Sour Cream*, Tajin*, Water",
               "allergens": [
-                "Wheat"
+                "Milk"
               ]
             },
             {
-              "title": "Tofu-ll Manila",
-              "description": "Romaine, tofu, sweet potato, roasted eggplant salad, carrots, pineapple, toasted coconut, creamy coconut lime dressing",
+              "title": "Havana Good Time",
+              "description": "Mixed Greens, Cucumber, Corn, Red Onion, Mojo Chicken, Crispy Tortilla, Crema Dressing",
+              "allergens": [
+                "Milk"
+              ]
+            },
+            {
+              "title": "Island Hopper",
+              "description": "Romaine lettuce, hearts of palm, cucumber, bell pepper, tofu, mojo dressing",
               "allergens": [
                 "Soy"
               ]
@@ -1175,20 +332,6 @@
               "title": "Greens",
               "description": "",
               "allergens": []
-            },
-            {
-              "title": "HERB TOFU",
-              "description": "tofu, parsley, onion, rice bran oil",
-              "allergens": [
-                "Soy"
-              ]
-            },
-            {
-              "title": "Assorted Cheeses",
-              "description": "",
-              "allergens": [
-                "Milk"
-              ]
             },
             {
               "title": "Assorted Toppings",
@@ -1207,120 +350,11 @@
               "allergens": []
             },
             {
-              "title": "CARROTS",
+              "title": "Assorted Cheeses",
               "description": "",
-              "allergens": []
-            },
-            {
-              "title": "Chicken Inasal",
-              "description": "Chicken, Ginger, Garlic, Lemongrass, Black pepper, Orange, Brown Sugar, Vinegar, Salt, Tamari, Gochugaru, Rice bran Oil",
-              "allergens": [
-                "Soy"
-              ]
-            },
-            {
-              "title": "CORN",
-              "description": "corn, salt, rice bran oil",
-              "allergens": []
-            },
-            {
-              "title": "CROUTON",
-              "description": "bread, olive oil, rice bran oil, onion powder, garlic powder, salt, pepper, dried basil, paprika, cayenne",
-              "allergens": [
-                "Wheat"
-              ]
-            },
-            {
-              "title": "CUCUMBER",
-              "description": "",
-              "allergens": []
-            },
-            {
-              "title": "Gouda",
-              "description": "Gouda Cheese",
               "allergens": [
                 "Milk"
               ]
-            },
-            {
-              "title": "GRILLED CHICKEN",
-              "description": "Chicken Breast, Rice bran Oil, Garlic, Parsley, Lemon Juice, Bay Leaf, dill, oregano, thyme, rosemary",
-              "allergens": []
-            },
-            {
-              "title": "HARD BOILED EGGS",
-              "description": "Egg",
-              "allergens": [
-                "Egg"
-              ]
-            },
-            {
-              "title": "MOZZARELLA",
-              "description": "mozzarella cheese",
-              "allergens": [
-                "Milk"
-              ]
-            },
-            {
-              "title": "PARMESAN",
-              "description": "Parmesan Cheese",
-              "allergens": [
-                "Milk"
-              ]
-            },
-            {
-              "title": "PEPPERONCINI",
-              "description": "Pepperoncini",
-              "allergens": []
-            },
-            {
-              "title": "PICKLED RED ONION",
-              "description": "red onion, vinegar, salt, sugar, water, pickling spice*",
-              "allergens": []
-            },
-            {
-              "title": "RADISH",
-              "description": "Radish",
-              "allergens": []
-            },
-            {
-              "title": "Roasted Eggplant Salad",
-              "description": "Eggplant, Garlic, Ginger, Mint, Cilantro, Vinegar, Salt, Rice Bran Oil, Green Chili, Vegan Oyster Sauce*, Sugar, Black Pepper",
-              "allergens": [
-                "Soy"
-              ]
-            },
-            {
-              "title": "Toasted Coconut",
-              "description": "coconut",
-              "allergens": []
-            },
-            {
-              "title": "TOMATOES",
-              "description": "",
-              "allergens": []
-            },
-            {
-              "title": "Creamy Coconut Lime Dressing",
-              "description": "Lime Juice, coconut milk, cane vinegar, agave, ginger, garlic, salt, white pepper",
-              "allergens": []
-            },
-            {
-              "title": "Filipino Adobo Dressing",
-              "description": "Rice bran oil, Cane vinegar, Tamari, Water, Brown sugar, Garlic, Bay Leaf, Black Pepper",
-              "allergens": [
-                "Soy"
-              ]
-            },
-            {
-              "title": "MAMA LIL'S PEPPERS",
-              "description": "Mama Lil's Peppers",
-              "allergens": []
-            },
-            {
-              "title": "PINEAPPLE",
-              "description": "pineapple",
-              "allergens": []
             }
           ],
           "inService": true
@@ -1329,7 +363,7 @@
           "id": "sweet-spot",
           "name": "Sweet Spot",
           "tagline": "A little something sweet to finish",
-          "hero": "Peanut Butter Cookies",
+          "hero": "Sweet Eat",
           "heroAllergens": [],
           "dishes": [
             {
@@ -1338,13 +372,11 @@
               "allergens": []
             },
             {
-              "title": "Peanut Butter Cookies",
-              "description": "Peanut Butter Cookies*",
+              "title": "HONEY CAKES with Eggnog Cremeux",
+              "description": "brown butter, sunflower oil, sunflower seed flour, AP flour, powdered sugar, granulated sugar, honey, egg whites, sour cream, baking powder, salt, vanilla, lemon zest, eggnog, cream, egg yolks, nutmeg",
               "allergens": [
                 "Egg",
                 "Milk",
-                "Peanut",
-                "Soy",
                 "Wheat"
               ]
             }
@@ -1356,510 +388,20 @@
         "inService": true,
         "name": "Hot Hands",
         "tagline": "Breakfast",
-        "hero": "Savory Sesame Coconut Peanut Congee Bar",
+        "hero": "Sunny Spuds Bowl",
         "dishes": [
           {
-            "title": "SESAME CONGEE",
-            "description": "rice, tamari*, sesame seed, water, Coconut Water",
-            "allergens": [
-              "Sesame",
-              "Soy"
-            ]
-          },
-          {
-            "title": "Tamari and Brown Sugar Sweet Potatoes",
-            "description": "sweet potatoes, tamari*, brown sugar, salt, Rice Bran oil",
-            "allergens": [
-              "Soy"
-            ]
-          },
-          {
-            "title": "POACHED EGG",
-            "description": "Egg",
+            "title": "SUNNY SPUDS BOWL WITH SAUSAGE",
+            "description": "Potatoes, Onion, Pepper, Sausage, Baby Kale, Rice Bran Oil, Salt, Pepper, Harissa Spice*, Paprika, Egg",
             "allergens": [
               "Egg"
             ]
           },
           {
-            "title": "CHINESE SAUSAGE",
-            "description": "Chinese Sausage",
-            "allergens": []
-          },
-          {
-            "title": "Chili Oil",
-            "description": "rice bran, red chilies, lemongrass, kaffir lime, salt",
-            "allergens": []
-          },
-          {
-            "title": "PEANUTS",
-            "description": "Peanuts",
-            "allergens": [
-              "Peanut"
-            ]
-          },
-          {
-            "title": "SCALLIONS",
-            "description": "scallion",
-            "allergens": []
-          },
-          {
-            "title": "Roasted Button Mushrooms",
-            "description": "mushrooms, rice bran oil, salt, pepper",
-            "allergens": []
-          },
-          {
-            "title": "Savory Sesame Coconut Peanut Congee Bar",
-            "description": "none",
-            "allergens": [
-              "Peanut",
-              "Sesame"
-            ]
-          }
-        ],
-        "sourceUrl": "https://snowflake.sifted.co/bellevue/meals"
-      }
-    },
-    {
-      "day": "Thursday",
-      "date": "Dec 17, 2026",
-      "stations": [
-        {
-          "id": "pure",
-          "name": "Pure",
-          "tagline": "Clean, vibrant, plant-forward",
-          "hero": "Roasted Shrimp",
-          "heroAllergens": [],
-          "dishes": [
-            {
-              "title": "HERB ROASTED SHRIMP",
-              "description": "shrimp, olive oil, herbs, lemon juice, salt",
-              "allergens": [
-                "Shellfish (shrimp)"
-              ]
-            },
-            {
-              "title": "CABBAGE STEAKS WITH GARBANZO BEANS",
-              "description": "Cabbage, Garbanzo beans, olive oil",
-              "allergens": []
-            },
-            {
-              "title": "Carrot & Zucchini SOUP",
-              "description": "Carrot, Zucchini, Cauliflower, vegetable stock, onions, garlic, salt, pepper, herbs",
-              "allergens": []
-            },
-            {
-              "title": "THAI RED RICE",
-              "description": "Red Rice, water",
-              "allergens": []
-            },
-            {
-              "title": "Steamed CAULIFLOWER",
-              "description": "Cauliflower",
-              "allergens": []
-            }
-          ],
-          "inService": true
-        },
-        {
-          "id": "rotating-plate",
-          "name": "Rotating Plate",
-          "tagline": "A new chef's special every day",
-          "hero": "Salvadorian Pork Guisado",
-          "heroAllergens": [],
-          "dishes": [
-            {
-              "title": "CURTIDO",
-              "description": "Cabbage, Carrot, Red Onion, Salt, Vinegar, Cilantro",
-              "allergens": []
-            },
-            {
-              "title": "PEANUT SESAME SALVADORIAN PORK GUISADO",
-              "description": "Pork Butt, Onion, Garlic, Oregano, Pepita, Guajillo Chili, Pepita, Cumin, Vegan Worcestershire sauce*, Achiote, Diced Tomato, Sesame seed, Peanut, Bay Leaf, Potato, Carrot, Chayote, White vinegar",
-              "allergens": [
-                "Peanut",
-                "Sesame",
-                "Soy"
-              ]
-            },
-            {
-              "title": "ROASTED PLANTAINS",
-              "description": "Cinnamon, Sugar, Clove, Salt, Plantain, rice bran oil",
-              "allergens": []
-            },
-            {
-              "title": "Toasted Garlic & Cotija Bread",
-              "description": "Baguette, Butter, Salt, Dried oregano, Cotija",
-              "allergens": [
-                "Milk",
-                "Wheat"
-              ]
-            },
-            {
-              "title": "SESAME PEANUT TOMATO BRAISED BEANS",
-              "description": "Butternut Squash Onion, Garlic, Oregano, Pepita, White beans, Vegetable stock, Guajillo Chili, Pepita, Cumin, Vegan Worcestershire sauce*, Achiote, Diced Tomato, Sesame seed, Peanut, Bay Leaf, Potato, Carrot, White Vinegar",
-              "allergens": [
-                "Peanut",
-                "Sesame",
-                "Soy"
-              ]
-            }
-          ],
-          "inService": true
-        },
-        {
-          "id": "wok-n-tandoor",
-          "name": "Wok N' Tandoor",
-          "tagline": "Asian wok and Indian tandoor classics",
-          "hero": "Hakka Chili Chicken",
-          "heroAllergens": [],
-          "dishes": [
-            {
-              "title": "KACHUMBER SALAD",
-              "description": "Cucumber, red Onion, Roma Tomato, Green chili, Cilantro, Lime Juice, Cumin, Salt, Pepper, Chaat Masala*, scallion,",
-              "allergens": []
-            },
-            {
-              "title": "CHILI GARLIC FRIED RICE",
-              "description": "Bell Pepper, Onion, Carrot, Tamari*, cumin seeds, MSG, Salt, Rice Bran Oil",
-              "allergens": [
-                "Soy"
-              ]
-            },
-            {
-              "title": "MUSHROOM CHILI",
-              "description": "Button Mushroom, Tamari*, Green Chili, Vinegar, White Pepper, Salt, Black Pepper, Rice Bran Oil",
-              "allergens": [
-                "Soy"
-              ]
-            },
-            {
-              "title": "Halal CHILI CHICKEN",
-              "description": "Halal Chicken Thigh, Cilantro, Scallion, Tamari*, Vinegar, White Pepper, Salt, Black Pepper, Rice Bran Oil, Sriracha, ketchup*, sugar",
-              "allergens": [
-                "Soy"
-              ]
-            },
-            {
-              "title": "VEGETABLE MANCHURIAN",
-              "description": "Celery, Cabbage, Carrots, Onion, white pepper, Salt, Black Pepper, Cornstarch, Rice Flour, Tamari*,  Vinegar, ketchup*, sugar, garlic, ginger, flour",
-              "allergens": [
-                "Soy",
-                "Wheat"
-              ]
-            },
-            {
-              "title": "CILANTRO MINT CHUTNEY",
-              "description": "Cilantro, Mint, Yogurt, Ginger, Garlic, Lemon Juice, Green Chili, Salt, Pepper",
-              "allergens": [
-                "Milk"
-              ]
-            }
-          ],
-          "inService": true
-        },
-        {
-          "id": "hot-hands",
-          "name": "Hot Hands",
-          "tagline": "Sandwiches, pizzas, and other handhelds",
-          "hero": "Bialy",
-          "heroAllergens": [],
-          "dishes": [
-            {
-              "title": "Steak & Cheese Bialy",
-              "description": "Pizza Dough (Flour, Barley Malt, Yeast, Olive Oil, Salt, Edison Bread Flour) Sliced Beef, Onion, Adobo Seasoning (Garlic powder, Onion Powder, Salt, Oregano, Black Pepper, Turmeric, Cumin), Rice Bran Oil, American Cheese, nigella seeds, chives, truffle oil, garlic confit",
-              "allergens": [
-                "Milk",
-                "Wheat"
-              ]
-            },
-            {
-              "title": "Caramelized Onion & Mushroom Bialy",
-              "description": "Pizza Dough (Flour, Barley Malt, Yeast, Olive Oil, Salt, Edison Bread Flour) Onion, Mushrooms, Rice Bran Oil, Herbs, salt, pepper, mozzarella, chives, mushroom seasoning*, truffle oil, garlic confit",
-              "allergens": [
-                "Milk",
-                "Wheat"
-              ]
-            },
-            {
-              "title": "Pickled Carrot & Cabbage SALAD",
-              "description": "Mustard, Fried Garbanzo, Napa cabbage, red onion, pickled carrots, cilantro, poppy seeds, olive oil, agave, lemon zest, salt, pepper",
-              "allergens": []
-            }
-          ],
-          "inService": true
-        },
-        {
-          "id": "wrap-culture",
-          "name": "Wrap Culture",
-          "tagline": "Hand-rolled wraps from around the globe",
-          "hero": "Adobo You Love Me and Tofu-ll Manila",
-          "heroAllergens": [],
-          "dishes": [
-            {
-              "title": "Mixed greens",
-              "description": "",
-              "allergens": []
-            },
-            {
-              "title": "ROMAINE",
-              "description": "Romaine",
-              "allergens": []
-            },
-            {
-              "title": "BALSAMIC Vinaigrette",
-              "description": "Dijon mustard*, balsamic vinegar, olive oil, rice bran oil, agave, garlic, salt, black pepper",
-              "allergens": []
-            },
-            {
-              "title": "Caesar Dressing",
-              "description": "Anchovy, Lemon, Mayonnaise*, Dijon mustard*, Black Pepper, sour cream*",
-              "allergens": [
-                "Egg",
-                "Fish",
-                "Milk",
-                "Soy"
-              ]
-            },
-            {
-              "title": "VEGAN RANCH DRESSING",
-              "description": "vegan mayonnaise*, garlic powder, onion powder, parsley, chives, dill, lemon juice, salt, pepper",
-              "allergens": [
-                "Soy"
-              ]
-            },
-            {
-              "title": "Adobo You Love Me",
-              "description": "English cucumber, red onion, shredded carrots, scallions, cilantro, toasted garlic, Filipino adobo dressing.",
-              "allergens": []
-            },
-            {
-              "title": "Baked Sweet Potato",
-              "description": "sweet potato, brown sugar, salt, cayenne, Rice Bran Oil, Cane vinegar",
-              "allergens": []
-            },
-            {
-              "title": "FLOUR TORTILLA (12\")",
-              "description": "flour tortillas",
-              "allergens": [
-                "Wheat"
-              ]
-            },
-            {
-              "title": "Tofu-ll Manila",
-              "description": "Romaine, tofu, sweet potato, roasted eggplant salad, carrots, pineapple, toasted coconut, creamy coconut lime dressing",
-              "allergens": [
-                "Soy"
-              ]
-            },
-            {
-              "title": "Greens",
-              "description": "",
-              "allergens": []
-            },
-            {
-              "title": "HERB TOFU",
-              "description": "tofu, parsley, onion, rice bran oil",
-              "allergens": [
-                "Soy"
-              ]
-            },
-            {
-              "title": "Assorted Cheeses",
-              "description": "",
-              "allergens": [
-                "Milk"
-              ]
-            },
-            {
-              "title": "Assorted Toppings",
-              "description": "",
-              "allergens": [
-                "Milk",
-                "Soy",
-                "Tree nuts (almond)",
-                "Tree nuts (walnut)",
-                "Wheat"
-              ]
-            },
-            {
-              "title": "Assorted Veggies",
-              "description": "",
-              "allergens": []
-            },
-            {
-              "title": "CARROTS",
-              "description": "",
-              "allergens": []
-            },
-            {
-              "title": "Chicken Inasal",
-              "description": "Chicken, Ginger, Garlic, Lemongrass, Black pepper, Orange, Brown Sugar, Vinegar, Salt, Tamari, Gochugaru, Rice bran Oil",
-              "allergens": [
-                "Soy"
-              ]
-            },
-            {
-              "title": "CORN",
-              "description": "corn, salt, rice bran oil",
-              "allergens": []
-            },
-            {
-              "title": "CROUTON",
-              "description": "bread, olive oil, rice bran oil, onion powder, garlic powder, salt, pepper, dried basil, paprika, cayenne",
-              "allergens": [
-                "Wheat"
-              ]
-            },
-            {
-              "title": "CUCUMBER",
-              "description": "",
-              "allergens": []
-            },
-            {
-              "title": "Gouda",
-              "description": "Gouda Cheese",
-              "allergens": [
-                "Milk"
-              ]
-            },
-            {
-              "title": "GRILLED CHICKEN",
-              "description": "Chicken Breast, Rice bran Oil, Garlic, Parsley, Lemon Juice, Bay Leaf, dill, oregano, thyme, rosemary",
-              "allergens": []
-            },
-            {
-              "title": "HARD BOILED EGGS",
-              "description": "Egg",
-              "allergens": [
-                "Egg"
-              ]
-            },
-            {
-              "title": "MOZZARELLA",
-              "description": "mozzarella cheese",
-              "allergens": [
-                "Milk"
-              ]
-            },
-            {
-              "title": "PARMESAN",
-              "description": "Parmesan Cheese",
-              "allergens": [
-                "Milk"
-              ]
-            },
-            {
-              "title": "PEPPERONCINI",
-              "description": "Pepperoncini",
-              "allergens": []
-            },
-            {
-              "title": "PICKLED RED ONION",
-              "description": "red onion, vinegar, salt, sugar, water, pickling spice*",
-              "allergens": []
-            },
-            {
-              "title": "RADISH",
-              "description": "Radish",
-              "allergens": []
-            },
-            {
-              "title": "Roasted Eggplant Salad",
-              "description": "Eggplant, Garlic, Ginger, Mint, Cilantro, Vinegar, Salt, Rice Bran Oil, Green Chili, Vegan Oyster Sauce*, Sugar, Black Pepper",
-              "allergens": [
-                "Soy"
-              ]
-            },
-            {
-              "title": "Toasted Coconut",
-              "description": "coconut",
-              "allergens": []
-            },
-            {
-              "title": "TOMATOES",
-              "description": "",
-              "allergens": []
-            },
-            {
-              "title": "Creamy Coconut Lime Dressing",
-              "description": "Lime Juice, coconut milk, cane vinegar, agave, ginger, garlic, salt, white pepper",
-              "allergens": []
-            },
-            {
-              "title": "Filipino Adobo Dressing",
-              "description": "Rice bran oil, Cane vinegar, Tamari, Water, Brown sugar, Garlic, Bay Leaf, Black Pepper",
-              "allergens": [
-                "Soy"
-              ]
-            },
-            {
-              "title": "MAMA LIL'S PEPPERS",
-              "description": "Mama Lil's Peppers",
-              "allergens": []
-            },
-            {
-              "title": "PINEAPPLE",
-              "description": "pineapple",
-              "allergens": []
-            }
-          ],
-          "inService": true
-        },
-        {
-          "id": "sweet-spot",
-          "name": "Sweet Spot",
-          "tagline": "A little something sweet to finish",
-          "hero": "Snowflake Sugar Cookies",
-          "heroAllergens": [],
-          "dishes": [
-            {
-              "title": "FRUIT",
-              "description": "",
-              "allergens": []
-            },
-            {
-              "title": "Snowflake Sugar Cookies",
-              "description": "Flour, baking powder, salt, butter, sugar, eggs, vanilla extract",
-              "allergens": [
-                "Egg",
-                "Milk",
-                "Wheat"
-              ]
-            }
-          ],
-          "inService": true
-        }
-      ],
-      "breakfast": {
-        "inService": true,
-        "name": "Hot Hands",
-        "tagline": "Breakfast",
-        "hero": "Breakfast Baguette with Pork, Egg, & Cheese",
-        "dishes": [
-          {
-            "title": "Breakfast Baguette with Pork, Cheese & Egg",
-            "description": "Baguette, liquid egg*, butter, salt, pepper, cheddar cheese, Salami (pork), Potato, Spicy Aioli (Vegan Mayonnaise*, Paprika, salt, pepper, cayenne, chipotle)",
+            "title": "SUNNY SPUDS BOWL WITH TOFU",
+            "description": "Potatoes, onion, Pepper, Tofu bits, baby kale, Egg, Rice Bran Oil, Salt, Pepper, Paprika, Harissa Spice*",
             "allergens": [
               "Egg",
-              "Milk",
-              "Soy",
-              "Wheat"
-            ]
-          },
-          {
-            "title": "Breakfast baguette with Egg, Tofu & Cheese",
-            "description": "Baguette ,Tofu, butter, salt, pepper, Cheddar cheese, potato, egg, Spicy Aioli (Vegan Mayonnaise*, Paprika, salt, pepper, cayenne, chipotle)",
-            "allergens": [
-              "Egg",
-              "Milk",
-              "Soy",
-              "Wheat"
-            ]
-          },
-          {
-            "title": "Spicy Aioli",
-            "description": "Vegan Mayonnaise*, Paprika, salt, pepper, cayenne, chipotle",
-            "allergens": [
               "Soy"
             ]
           }
@@ -1868,39 +410,45 @@
       }
     },
     {
-      "day": "Friday",
-      "date": "Dec 18, 2026",
+      "day": "Tuesday",
+      "date": "Dec 22, 2026",
       "stations": [
         {
           "id": "pure",
           "name": "Pure",
           "tagline": "Clean, vibrant, plant-forward",
-          "hero": "Grilled Chicken Breast",
+          "hero": "Oven Roasted Chicken with Lemon & Dill",
           "heroAllergens": [],
           "dishes": [
             {
-              "title": "GRILLED CHICKEN BREAST",
-              "description": "chicken breast, kosher salt, Olive oil, Pepper",
+              "title": "Oven Roasted Chicken WITH LEMON AND DILL",
+              "description": "Chicken Breast, Extra Virgin Olive Oil, Salt, Lemon Juice, Dill, Lemons",
+              "allergens": [
+                "Fish"
+              ]
+            },
+            {
+              "title": "GRILLED TOFU",
+              "description": "tofu, olive oil, salt",
+              "allergens": [
+                "Soy"
+              ]
+            },
+            {
+              "title": "TOASTED Barley PILAF",
+              "description": "Barley, Onion, celery, parsley, lemon juice, olive oil",
+              "allergens": [
+                "Wheat"
+              ]
+            },
+            {
+              "title": "Steamed Zucchini",
+              "description": "Zucchini",
               "allergens": []
             },
             {
-              "title": "Lentil Salad",
-              "description": "lentils, apple, celery, parsley, olive oil, lemon juice, herbs, toasted Pepitas, salt, pepper",
-              "allergens": []
-            },
-            {
-              "title": "ROASTED MUSHROOMS",
-              "description": "mushrooms, olive oil, salt",
-              "allergens": []
-            },
-            {
-              "title": "Steamed BROCCOLI",
-              "description": "broccoli, olive oil, salt, pepper",
-              "allergens": []
-            },
-            {
-              "title": "CREAMY MUSHROOM  SOUP",
-              "description": "Button Mushroom, dried shiitake mushrooms, mushroom seasoning, oat milk, herbs, salt, pepper, olive oil, garlic",
+              "title": "VEGAN SOUP",
+              "description": "",
               "allergens": []
             }
           ],
@@ -1910,48 +458,35 @@
           "id": "rotating-plate",
           "name": "Rotating Plate",
           "tagline": "A new chef's special every day",
-          "hero": "Chicken Paprikash",
+          "hero": "Herb Roasted Bavette Steak",
           "heroAllergens": [],
           "dishes": [
             {
-              "title": "CUCUMBER SALAD",
-              "description": "Cucumber, Dill, Garlic, Vinegar, Salt, olive oil",
+              "title": "BAVETTE STEAK",
+              "description": "Bavette Steak, Rice Bran oil, Garlic, Rosemary, Parsley, Salt, Pepper",
               "allergens": []
             },
             {
-              "title": "EGG NOODLES",
-              "description": "egg noodles, rice bran oil",
-              "allergens": [
-                "Egg",
-                "Wheat"
-              ]
+              "title": "HERB ROAST TOFU",
+              "description": "Tofu, herbs, garlic, olive oil, salt, pepper",
+              "allergens": []
             },
             {
-              "title": "CHICKEN PAPRIKASH",
-              "description": "Chicken Thigh, rice bran oil, Paprika, Bell Pepper, Butter, Onion, Garlic, Flour, Crushed Tomatoes, Chicken Drippings, Salt, Pepper, Sour Cream, Parsley, smoked paprika",
+              "title": "YORKSHIRE PUDDING",
+              "description": "Flour, Rice bran oil, Milk, Eggs, Salt,",
+              "allergens": []
+            },
+            {
+              "title": "GLAZED CARROTS",
+              "description": "carrots, salt, rice bran oil, honey, lemon juice, herbs",
+              "allergens": []
+            },
+            {
+              "title": "Mushroom GRAVY",
+              "description": "Onion, garlic, Mushroom, Mushroom seasoning, butter, flour, heavy cream, sour cream, chives, vegetable stock",
               "allergens": [
                 "Milk",
                 "Wheat"
-              ]
-            },
-            {
-              "title": "Tofu PAPRIKASH",
-              "description": "Tofu, rice bran oil, bell pepper, salt, pepper, vegan butter*, onion, garlic, flour, crushed tomatoes, vegetable stock, oat milk, parsley, paprika",
-              "allergens": [
-                "Soy",
-                "Wheat"
-              ]
-            },
-            {
-              "title": "Braised CABBAGE",
-              "description": "Green Cabbage, Golden Raisin, Onion, Garlic, Sugar, Champagne Vinegar, Salt, White Pepper, Rice Bran Oil, parsley",
-              "allergens": []
-            },
-            {
-              "title": "Dill SOUR CREAM",
-              "description": "Dill, Sour cream, lemon juice, salt",
-              "allergens": [
-                "Milk"
               ]
             }
           ],
@@ -1961,25 +496,98 @@
           "id": "wok-n-tandoor",
           "name": "Wok N' Tandoor",
           "tagline": "Asian wok and Indian tandoor classics",
-          "hero": "",
+          "hero": "General Tso's Chicken",
           "heroAllergens": [],
-          "dishes": [],
-          "inService": false
+          "dishes": [
+            {
+              "title": "ROASTED SESAME GENERAL TSO'S CHICKEN",
+              "description": "chicken, hoisin sauce, tamari, rice vinegar, sambal, brown sugar, sesame oil, corn flour, chicken base, ginger, garlic, non-GMO rice bran oil, salt, black pepper",
+              "allergens": [
+                "Soy",
+                "Wheat"
+              ]
+            },
+            {
+              "title": "ROASTED SESAME GENERAL TSO'S TOFU",
+              "description": "tofu, hoisin sauce, tamari, rice vinegar, sambal, brown sugar, sesame oil, corn flour, chicken base, ginger, garlic, non-GMO rice bran oil, salt, black pepper",
+              "allergens": [
+                "Soy",
+                "Wheat"
+              ]
+            },
+            {
+              "title": "BASMATI RICE",
+              "description": "Basmati Rice",
+              "allergens": []
+            },
+            {
+              "title": "STEAMED GARLIC & GINGER BROCCOLI",
+              "description": "broccoli, garlic, Ginger, Salt",
+              "allergens": []
+            },
+            {
+              "title": "GENERAL TSO's SAUCE",
+              "description": "garlic, ginger, tamari, honey, chilies, cornstarch, vinegar",
+              "allergens": []
+            }
+          ],
+          "inService": true
         },
         {
           "id": "hot-hands",
           "name": "Hot Hands",
           "tagline": "Sandwiches, pizzas, and other handhelds",
-          "hero": "",
+          "hero": "Holiday Sausage Rolls",
           "heroAllergens": [],
-          "dishes": [],
-          "inService": false
+          "dishes": [
+            {
+              "title": "HOLIDAY SAUSAGE ROLLS",
+              "description": "Puff Pastry, Egg, Ground Pork, Sage, Onion, Cranberry, Sugar, Cinnamon, allspice, nutmeg, salt, Poppy Seeds",
+              "allergens": [
+                "Wheat"
+              ]
+            },
+            {
+              "title": "WILD MUSHROOM AND ALMOND ROLL",
+              "description": "Mushroom, Onion, Almond, Parsley, Olive oil, Salt, Mushroom seasoning, Honey, Thyme",
+              "allergens": [
+                "Tree nuts (almond)",
+                "Wheat"
+              ]
+            },
+            {
+              "title": "ONION RINGS",
+              "description": "Onion Rings",
+              "allergens": [
+                "Egg",
+                "Milk",
+                "Soy",
+                "Wheat"
+              ]
+            },
+            {
+              "title": "FRENCH FRIES",
+              "description": "French fries",
+              "allergens": []
+            },
+            {
+              "title": "ARUGULA SALAD",
+              "description": "Arugula, Cucumber, Red Onion, Italian Vinaigrette",
+              "allergens": []
+            },
+            {
+              "title": "CLASSIC MUSTARD SAUCE",
+              "description": "Onion, Mustard, Allspice, nutmeg, Salt, Sugar, Rice Bran Oil, Heavy Cream, Coriander",
+              "allergens": []
+            }
+          ],
+          "inService": true
         },
         {
           "id": "wrap-culture",
           "name": "Wrap Culture",
           "tagline": "Hand-rolled wraps from around the globe",
-          "hero": "Adobo You Love Me and Tofu-ll Manila",
+          "hero": "Havana Good Time and Island Hopper",
           "heroAllergens": [],
           "dishes": [
             {
@@ -1999,7 +607,7 @@
             },
             {
               "title": "Caesar Dressing",
-              "description": "Anchovy, Lemon, Mayonnaise*, Dijon mustard*, Black Pepper, sour cream*",
+              "description": "Anchovy, Lemon, Mayonnaise*, Dijon mustard*, Black Pepper, sour cream",
               "allergens": [
                 "Egg",
                 "Fish",
@@ -2008,21 +616,23 @@
               ]
             },
             {
-              "title": "VEGAN RANCH DRESSING",
-              "description": "vegan mayonnaise*, garlic powder, onion powder, parsley, chives, dill, lemon juice, salt, pepper",
+              "title": "Cilantro Lime Crema",
+              "description": "need",
               "allergens": [
-                "Soy"
+                "Milk"
               ]
             },
             {
-              "title": "Adobo You Love Me",
-              "description": "English cucumber, red onion, shredded carrots, scallions, cilantro, toasted garlic, Filipino adobo dressing.",
+              "title": "Mojo Citrus Vinaigrette",
+              "description": "need",
               "allergens": []
             },
             {
-              "title": "Baked Sweet Potato",
-              "description": "sweet potato, brown sugar, salt, cayenne, Rice Bran Oil, Cane vinegar",
-              "allergens": []
+              "title": "VEGAN RANCH DRESSING",
+              "description": "vegan mayonnaise, garlic powder, onion powder, parsley, chives, dill, lemon juice, salt, pepper",
+              "allergens": [
+                "Soy"
+              ]
             },
             {
               "title": "FLOUR TORTILLA (12\")",
@@ -2032,15 +642,18 @@
               ]
             },
             {
-              "title": "Tofu-ll Manila",
-              "description": "Romaine, tofu, sweet potato, roasted eggplant salad, carrots, pineapple, toasted coconut, creamy coconut lime dressing",
-              "allergens": [
-                "Soy"
-              ]
+              "title": "BLACK BEANS",
+              "description": "black beans, olive oil, salt, pepper",
+              "allergens": []
             },
             {
               "title": "Greens",
               "description": "",
+              "allergens": []
+            },
+            {
+              "title": "Caribbean Chicken Mojo",
+              "description": "need",
               "allergens": []
             },
             {
@@ -2074,20 +687,32 @@
               "allergens": []
             },
             {
-              "title": "CARROTS",
-              "description": "",
+              "title": "BELL PEPPER",
+              "description": "bell peppers",
               "allergens": []
             },
             {
-              "title": "Chicken Inasal",
-              "description": "Chicken, Ginger, Garlic, Lemongrass, Black pepper, Orange, Brown Sugar, Vinegar, Salt, Tamari, Gochugaru, Rice bran Oil",
+              "title": "CHEDDAR",
+              "description": "Cheddar cheese",
               "allergens": [
-                "Soy"
+                "Milk"
+              ]
+            },
+            {
+              "title": "COJITA CHEESE",
+              "description": "",
+              "allergens": [
+                "Milk"
               ]
             },
             {
               "title": "CORN",
               "description": "corn, salt, rice bran oil",
+              "allergens": []
+            },
+            {
+              "title": "Crispy Tortilla Chips",
+              "description": "need",
               "allergens": []
             },
             {
@@ -2103,13 +728,6 @@
               "allergens": []
             },
             {
-              "title": "Gouda",
-              "description": "Gouda Cheese",
-              "allergens": [
-                "Milk"
-              ]
-            },
-            {
               "title": "GRILLED CHICKEN",
               "description": "Chicken Breast, Rice bran Oil, Garlic, Parsley, Lemon Juice, Bay Leaf, dill, oregano, thyme, rosemary",
               "allergens": []
@@ -2122,11 +740,19 @@
               ]
             },
             {
-              "title": "MOZZARELLA",
-              "description": "mozzarella cheese",
-              "allergens": [
-                "Milk"
-              ]
+              "title": "Havana Good Time",
+              "description": "need",
+              "allergens": []
+            },
+            {
+              "title": "HEARTS OF PALM SALAD",
+              "description": "NEED",
+              "allergens": []
+            },
+            {
+              "title": "Island Hopper",
+              "description": "need",
+              "allergens": []
             },
             {
               "title": "PARMESAN",
@@ -2137,7 +763,7 @@
             },
             {
               "title": "PEPPERONCINI",
-              "description": "Pepperoncini",
+              "description": "Pepperoncini peppers",
               "allergens": []
             },
             {
@@ -2146,22 +772,8 @@
               "allergens": []
             },
             {
-              "title": "RADISH",
-              "description": "Radish",
-              "allergens": []
-            },
-            {
-              "title": "Roasted Sesame Eggplant Salad",
-              "description": "Eggplant, Garlic, Ginger, Mint, Cilantro, Vinegar, Salt, Rice Bran Oil, Green Chili, Hoisin*, Sugar, Black Pepper",
-              "allergens": [
-                "Sesame",
-                "Soy",
-                "Wheat"
-              ]
-            },
-            {
-              "title": "Toasted Coconut",
-              "description": "coconut",
+              "title": "RED ONION",
+              "description": "red onion",
               "allergens": []
             },
             {
@@ -2170,30 +782,13 @@
               "allergens": []
             },
             {
-              "title": "Creamy Coconut Lime Dressing",
-              "description": "Lime Juice, coconut milk, cane vinegar, agave, ginger, garlic, salt, white pepper",
-              "allergens": []
-            },
-            {
-              "title": "Filipino Adobo Dressing",
-              "description": "Rice bran oil, Cane vinegar, Tamari, Water, Brown sugar, Garlic, Bay Leaf, Black Pepper",
-              "allergens": [
-                "Soy"
-              ]
-            },
-            {
               "title": "MAMA LIL'S PEPPERS",
               "description": "Mama Lil's Peppers",
               "allergens": []
             },
             {
-              "title": "PINEAPPLE",
-              "description": "pineapple",
-              "allergens": []
-            },
-            {
-              "title": "ROASTED CAULIFLOWER",
-              "description": "roasted cauliflower, brown sugar, salt, cayenne, Rice Bran Oil, Cane vinegar",
+              "title": "MANGO",
+              "description": "",
               "allergens": []
             }
           ],
@@ -2203,7 +798,7 @@
           "id": "sweet-spot",
           "name": "Sweet Spot",
           "tagline": "A little something sweet to finish",
-          "hero": "Pfeffernüsse",
+          "hero": "Sweet Eat",
           "heroAllergens": [],
           "dishes": [
             {
@@ -2212,8 +807,8 @@
               "allergens": []
             },
             {
-              "title": "Pfeffernüsse",
-              "description": "flour, baking soda, salt, cinnamon, cloves, allspice, ginger, cardamom, white pepper, brown sugar, honey, butter, heavy cream, egg, powdered sugar",
+              "title": "Oatmeal Raisin Cookie*",
+              "description": "",
               "allergens": [
                 "Egg",
                 "Milk",
@@ -2228,28 +823,419 @@
         "inService": true,
         "name": "Hot Hands",
         "tagline": "Breakfast",
-        "hero": "Scallion Pancake, Scrambled Egg, Chinese Sausage and Chili Crisp",
+        "hero": "Sesame Fried Rice with Shrimp",
         "dishes": [
           {
-            "title": "Scallion Pancakes with Scrambled Eggs",
-            "description": "Scallion Pancake, Liquid Egg, Salt, White Pepper, Scallion, Rice Bran Oil",
+            "title": "SESAME FRIED RICE WITH SHRIMP",
+            "description": "shrimp, steamed jasmine rice, rice bran oil, Egg, soy sauce, green onions, Edamame, Sesame oil, Sugar, Vinegar",
             "allergens": [
               "Egg",
-              "Wheat"
+              "Sesame",
+              "Shellfish (shrimp)",
+              "Soy"
             ]
           },
           {
-            "title": "Scallion Pancakes with Chinese Sausage and Eggs",
-            "description": "Scallion Pancake, Rice Bran Oil, Salt, White Pepper, Chinese Sausage, Scallion, Liquid Egg",
+            "title": "SESAME CRISPY TOFU FRIED RICE",
+            "description": "tofu, steamed jasmine rice, celery, rice bran oil, pineapple chunks, red bell peppers, Egg, soy sauce, green onions, Edamame, Sesame oil, Sugar, Black Vinegar",
             "allergens": [
               "Egg",
-              "Wheat"
+              "Sesame",
+              "Soy"
+            ]
+          }
+        ],
+        "sourceUrl": "https://snowflake.sifted.co/bellevue/meals"
+      }
+    },
+    {
+      "day": "Wednesday",
+      "date": "Dec 23, 2026",
+      "stations": [
+        {
+          "id": "pure",
+          "name": "Pure",
+          "tagline": "Clean, vibrant, plant-forward",
+          "hero": "Oven Roasted Chicken",
+          "heroAllergens": [],
+          "dishes": [
+            {
+              "title": "OVEN ROASTED CHICKEN",
+              "description": "chicken breast, kosher salt, black pepper, Olive oil, Herbs",
+              "allergens": []
+            },
+            {
+              "title": "CAULIFLOWER STEAK",
+              "description": "cauliflower, salt, black pepper, Olive oil",
+              "allergens": []
+            },
+            {
+              "title": "VEGAN SOUP",
+              "description": "",
+              "allergens": []
+            },
+            {
+              "title": "Steamed Potatoes",
+              "description": "Potatoes",
+              "allergens": [
+                "Milk"
+              ]
+            },
+            {
+              "title": "STEAMED CORN",
+              "description": "corn, salt, pepper",
+              "allergens": []
+            }
+          ],
+          "inService": true
+        },
+        {
+          "id": "rotating-plate",
+          "name": "Rotating Plate",
+          "tagline": "A new chef's special every day",
+          "hero": "",
+          "heroAllergens": [],
+          "dishes": [],
+          "inService": false
+        },
+        {
+          "id": "wok-n-tandoor",
+          "name": "Wok N' Tandoor",
+          "tagline": "Asian wok and Indian tandoor classics",
+          "hero": "Thai Basil Chicken",
+          "heroAllergens": [],
+          "dishes": [
+            {
+              "title": "JASMINE RICE",
+              "description": "jasmine rice",
+              "allergens": []
+            },
+            {
+              "title": "STEAMED CAULIFLOWER with GARLIC & GINGER",
+              "description": "Cauliflower, garlic, ginger, salt, pepper, vegan fish sauce",
+              "allergens": [
+                "Sesame"
+              ]
+            },
+            {
+              "title": "Roasted THAI TOFU with BASIL",
+              "description": "Tofu, Light soy sauce, White pepper, Garlic, Rice Bran oil, salt, cornstarch, thai basil, Shallot, red bell peppers, oyster sauce, dark soy sauce, vegan fish sauce, palm sugar, vegetable stock, mushroom stir fry sauce*, dark soy sauce, vegan fish sauce, palm sugar, vegetable stock, green beans.",
+              "allergens": [
+                "Soy"
+              ]
+            },
+            {
+              "title": "SWEET & SOUR SAUCE",
+              "description": "garlic, sugar, chili, sambal, vinegar, ginegr",
+              "allergens": [
+                "Fish"
+              ]
+            },
+            {
+              "title": "THAI BASIL CHICKEN",
+              "description": "Chicken Thighs, Light soy sauce, White pepper, Garlic, Rice Bran oil, salt, cornstarch, thai basil, Shallot, red bell peppers, oyster sauce, dark soy sauce, vegan fish sauce, sugar, vegetable stock\n\ngarlic ginger oyster sauce basil and fish sauce",
+              "allergens": [
+                "Soy"
+              ]
+            }
+          ],
+          "inService": true
+        },
+        {
+          "id": "hot-hands",
+          "name": "Hot Hands",
+          "tagline": "Sandwiches, pizzas, and other handhelds",
+          "hero": "Meat Lovers Pizza",
+          "heroAllergens": [],
+          "dishes": [
+            {
+              "title": "Chopped Salad",
+              "description": "Romaine lettuce, Red Cabbage, Garbanzo Bean, Tomato, Cucumber, Pickled Red Onion, Pickling Spice, Pepperoncini Peppers, Red Wine Vinegar, Oregano, Basil, Onion Powder, Salt, Black Pepper, Olive Oil, Rice Bran Oil, Basil, jalapeno, garlic powder, pickled cauliflower, carrot, garlic, cucumber, celery",
+              "allergens": []
+            },
+            {
+              "title": "Veggie Supreme Pizza",
+              "description": "Pizza Dough (Flour, Barley Malt, Yeast, Olive Oil, Salt, Edison Bread Flour)",
+              "allergens": [
+                "Milk",
+                "Wheat"
+              ]
+            },
+            {
+              "title": "Cheese Pizza",
+              "description": "Pizza Dough (Flour, Barley Malt, Yeast, Olive Oil, Salt, Edison Bread Flour) Tomato Sauce (Crushed Tomato, Olive Oil, Onion, Garlic, Basil, Oregano, Salt, Pepper) Mozzarella Cheese",
+              "allergens": [
+                "Milk",
+                "Wheat"
+              ]
+            },
+            {
+              "title": "Meat Lovers Pizza",
+              "description": "Pizza dough (Flour, Barley Malt, Yeast, Olive Oil, Salt, Edison Bread Flour)",
+              "allergens": [
+                "Milk",
+                "Wheat"
+              ]
+            }
+          ],
+          "inService": true
+        },
+        {
+          "id": "wrap-culture",
+          "name": "Wrap Culture",
+          "tagline": "Hand-rolled wraps from around the globe",
+          "hero": "Havana Good Time and Island Hopper",
+          "heroAllergens": [],
+          "dishes": [
+            {
+              "title": "Mixed greens",
+              "description": "",
+              "allergens": []
+            },
+            {
+              "title": "ROMAINE",
+              "description": "Romaine",
+              "allergens": []
+            },
+            {
+              "title": "BALSAMIC Vinaigrette",
+              "description": "Dijon mustard*, balsamic vinegar, olive oil, rice bran oil, agave, garlic, salt, black pepper",
+              "allergens": []
+            },
+            {
+              "title": "Caesar Dressing",
+              "description": "Anchovy, Lemon, Mayonnaise*, Dijon mustard*, Black Pepper, sour cream",
+              "allergens": [
+                "Egg",
+                "Fish",
+                "Milk",
+                "Soy"
+              ]
+            },
+            {
+              "title": "Cilantro Lime Crema",
+              "description": "need",
+              "allergens": [
+                "Milk"
+              ]
+            },
+            {
+              "title": "Mojo Citrus Vinaigrette",
+              "description": "need",
+              "allergens": []
+            },
+            {
+              "title": "VEGAN RANCH DRESSING",
+              "description": "vegan mayonnaise, garlic powder, onion powder, parsley, chives, dill, lemon juice, salt, pepper",
+              "allergens": [
+                "Soy"
+              ]
+            },
+            {
+              "title": "FLOUR TORTILLA (12\")",
+              "description": "flour tortillas",
+              "allergens": [
+                "Wheat"
+              ]
+            },
+            {
+              "title": "BLACK BEANS",
+              "description": "black beans, olive oil, salt, pepper",
+              "allergens": []
+            },
+            {
+              "title": "Greens",
+              "description": "",
+              "allergens": []
+            },
+            {
+              "title": "Caribbean Chicken Mojo",
+              "description": "need",
+              "allergens": []
+            },
+            {
+              "title": "HERB TOFU",
+              "description": "tofu, parsley, onion, rice bran oil",
+              "allergens": [
+                "Soy"
+              ]
+            },
+            {
+              "title": "Assorted Cheeses",
+              "description": "",
+              "allergens": [
+                "Milk"
+              ]
+            },
+            {
+              "title": "Assorted Toppings",
+              "description": "",
+              "allergens": [
+                "Milk",
+                "Soy",
+                "Tree nuts (almond)",
+                "Tree nuts (walnut)",
+                "Wheat"
+              ]
+            },
+            {
+              "title": "Assorted Veggies",
+              "description": "",
+              "allergens": []
+            },
+            {
+              "title": "BELL PEPPER",
+              "description": "bell peppers",
+              "allergens": []
+            },
+            {
+              "title": "CHEDDAR",
+              "description": "Cheddar cheese",
+              "allergens": [
+                "Milk"
+              ]
+            },
+            {
+              "title": "COJITA CHEESE",
+              "description": "",
+              "allergens": [
+                "Milk"
+              ]
+            },
+            {
+              "title": "CORN",
+              "description": "corn, salt, rice bran oil",
+              "allergens": []
+            },
+            {
+              "title": "Crispy Tortilla Chips",
+              "description": "need",
+              "allergens": []
+            },
+            {
+              "title": "CROUTON",
+              "description": "bread, olive oil, rice bran oil, onion powder, garlic powder, salt, pepper, dried basil, paprika, cayenne",
+              "allergens": [
+                "Wheat"
+              ]
+            },
+            {
+              "title": "CUCUMBER",
+              "description": "",
+              "allergens": []
+            },
+            {
+              "title": "GRILLED CHICKEN",
+              "description": "Chicken Breast, Rice bran Oil, Garlic, Parsley, Lemon Juice, Bay Leaf, dill, oregano, thyme, rosemary",
+              "allergens": []
+            },
+            {
+              "title": "HARD BOILED EGGS",
+              "description": "Egg",
+              "allergens": [
+                "Egg"
+              ]
+            },
+            {
+              "title": "Havana Good Time",
+              "description": "need",
+              "allergens": []
+            },
+            {
+              "title": "HEARTS OF PALM SALAD",
+              "description": "NEED",
+              "allergens": []
+            },
+            {
+              "title": "Island Hopper",
+              "description": "need",
+              "allergens": []
+            },
+            {
+              "title": "PARMESAN",
+              "description": "Parmesan Cheese",
+              "allergens": [
+                "Milk"
+              ]
+            },
+            {
+              "title": "PEPPERONCINI",
+              "description": "Pepperoncini peppers",
+              "allergens": []
+            },
+            {
+              "title": "PICKLED RED ONION",
+              "description": "red onion, vinegar, salt, sugar, water, pickling spice*",
+              "allergens": []
+            },
+            {
+              "title": "RED ONION",
+              "description": "red onion",
+              "allergens": []
+            },
+            {
+              "title": "TOMATOES",
+              "description": "",
+              "allergens": []
+            },
+            {
+              "title": "MAMA LIL'S PEPPERS",
+              "description": "Mama Lil's Peppers",
+              "allergens": []
+            },
+            {
+              "title": "MANGO",
+              "description": "",
+              "allergens": []
+            }
+          ],
+          "inService": true
+        },
+        {
+          "id": "sweet-spot",
+          "name": "Sweet Spot",
+          "tagline": "A little something sweet to finish",
+          "hero": "Vanilla Cupcakes",
+          "heroAllergens": [],
+          "dishes": [
+            {
+              "title": "FRUIT",
+              "description": "",
+              "allergens": []
+            },
+            {
+              "title": "Vanilla Cupcakes",
+              "description": "cake flour, baking powder, baking soda, salt, butter, granulated sugar, egg whites, sour cream, vanilla, milk, food coloring, sprinkles, powdered sugar, heavy cream",
+              "allergens": [
+                "Egg",
+                "Milk",
+                "Wheat"
+              ]
+            }
+          ],
+          "inService": true
+        }
+      ],
+      "breakfast": {
+        "inService": true,
+        "name": "Hot Hands",
+        "tagline": "Breakfast",
+        "hero": "Pork Hash with Poached Egg and Bernaise",
+        "dishes": [
+          {
+            "title": "Pork Hash with Poached Egg and Bernaise",
+            "description": "Pork, Onion, Potato, Parsley, Tarragon, Egg, Butter, Lemon Juice, Paprika, Salt, Peper, Rice Bran Oil, Cayenne Pepper",
+            "allergens": [
+              "Egg"
             ]
           },
           {
-            "title": "CHILI CRISP",
-            "description": "Garlic, Ginger, Brown Sugar, Chilis, Rice Bran Oil, Salt",
-            "allergens": []
+            "title": "Tofu Hash, Poached Egg and Bernaise",
+            "description": "Tofu, Rice Bran Oil, Salt, Pepper, Egg, Lemon Juice, Tarragon, Cayenne Pepper, Paprika, Parsley, Onion, potato",
+            "allergens": [
+              "Egg",
+              "Soy"
+            ]
           }
         ],
         "sourceUrl": "https://snowflake.sifted.co/bellevue/meals"
