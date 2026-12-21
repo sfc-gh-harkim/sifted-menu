@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T21:17:56.564Z",
+  "generatedAt": "2026-12-21T21:50:10.930Z",
   "weekLabel": "Week of 21 December",
   "surveyUrl": "https://cxmresponse.omnixm.com/#/response?q=%26%25$%2Fsid232974%26%25$%2F%3D6399%3DRestaurant%3Dfalse%3D0%3D0%3D0%3DWebLink%3D0",
   "sources": [
@@ -48,40 +48,10 @@
           "id": "pure",
           "name": "Pure",
           "tagline": "Clean, vibrant, plant-forward",
-          "hero": "Herb Roasted Chicken",
+          "hero": "",
           "heroAllergens": [],
-          "dishes": [
-            {
-              "title": "ROASTED HERB CHICKEN",
-              "description": "Chicken, olive oil, salt, pepper, herbs",
-              "allergens": []
-            },
-            {
-              "title": "HERB ROASTED TOFU",
-              "description": "tofu, herbs, rice bran oil, salt, pepper",
-              "allergens": [
-                "Soy"
-              ]
-            },
-            {
-              "title": "COUSCOUS SALAD",
-              "description": "Couscous, Raisin, Red Onion, Mint, Parsley, Cumin, Coriander, Lemon Juice, Evoo, Salt, Sumac",
-              "allergens": [
-                "Wheat"
-              ]
-            },
-            {
-              "title": "BROCCOLI",
-              "description": "broccoli, olive oil, salt, pepper",
-              "allergens": []
-            },
-            {
-              "title": "VEGAN SOUP",
-              "description": "",
-              "allergens": []
-            }
-          ],
-          "inService": true
+          "dishes": [],
+          "inService": false
         },
         {
           "id": "rotating-plate",
@@ -92,14 +62,15 @@
           "dishes": [
             {
               "title": "Moo Shoo Pork Bowl",
-              "description": "ground pork, garlic, ginger, five spices, hoisin sauce, oyster sauce, sugar \nrice bran oil",
+              "description": "ground pork, garlic, ginger, five spices, hoisin sauce, oyster sauce, sugar, \nrice bran oil",
               "allergens": [
-                "Shellfish (oyster)"
+                "Shellfish (oyster)",
+                "Soy"
               ]
             },
             {
               "title": "Moo Shoo Tofu Bowl",
-              "description": "Tofu, garlic, ginger, five spices, hoisin sauce, vegan oyster sauce, sugar ,rice bran oil",
+              "description": "Tofu, garlic, ginger, five spices, hoisin sauce, vegan oyster sauce, sugar, rice bran oil",
               "allergens": [
                 "Soy"
               ]
@@ -110,15 +81,15 @@
               "allergens": []
             },
             {
-              "title": "Roasted Cabbage with Sweet & Sour Sauce",
-              "description": "cabbage, rice bran oil, garlic, salt, Tamari, sugar, vinegar, Cornstarch",
+              "title": "Scallion Soy Sauce",
+              "description": "Tamari, Sugar, Vinegar, Scallion",
               "allergens": [
                 "Soy"
               ]
             },
             {
-              "title": "Scallion Soy Sauce",
-              "description": "Tamari, Sugar, Vinegar, Scallion",
+              "title": "Roasted Cabbage with Sweet and Sour Sauce",
+              "description": "cabbage, rice bran oil, garlic, salt, tamari, sugar, vinegar, cornstarch",
               "allergens": [
                 "Soy"
               ]
@@ -228,7 +199,7 @@
             },
             {
               "title": "HEARTS OF PALM SALAD",
-              "description": "Hearts of Palm, Red Onion, Shredded Carrots, Cilantro, Lime Juice, Tajin*, Salt, Pepper",
+              "description": "Hearts of Palm, Red Onion, Shredded Carrots, Cilantro, Lime Juice, olive oil, Tajin*, Salt, Pepper",
               "allergens": []
             },
             {
@@ -355,6 +326,23 @@
               "allergens": [
                 "Milk"
               ]
+            },
+            {
+              "title": "CARROTS",
+              "description": "",
+              "allergens": []
+            },
+            {
+              "title": "RADISH",
+              "description": "Radish",
+              "allergens": []
+            },
+            {
+              "title": "MISO SOUP",
+              "description": "Miso paste, water, tofu, green onions, wakame",
+              "allergens": [
+                "Soy"
+              ]
             }
           ],
           "inService": true
@@ -363,7 +351,7 @@
           "id": "sweet-spot",
           "name": "Sweet Spot",
           "tagline": "A little something sweet to finish",
-          "hero": "Sweet Eat",
+          "hero": "HONEY CAKES with Eggnog Cremeux",
           "heroAllergens": [],
           "dishes": [
             {
@@ -372,8 +360,8 @@
               "allergens": []
             },
             {
-              "title": "HONEY CAKES with Eggnog Cremeux",
-              "description": "brown butter, sunflower oil, sunflower seed flour, AP flour, powdered sugar, granulated sugar, honey, egg whites, sour cream, baking powder, salt, vanilla, lemon zest, eggnog, cream, egg yolks, nutmeg",
+              "title": "Honey Cakes with Eggnog Cremeux",
+              "description": "brown butter, sunflower oil, sunflower seed flour, AP flour, powdered sugar, granulated sugar, honey, egg whites, sour cream, baking powder, salt, vanilla, lemon zest, eggnog, cream, egg yolks, nutmeg, white chocolate, gelatin (may contain animal by products)",
               "allergens": [
                 "Egg",
                 "Milk",
@@ -572,7 +560,7 @@
             },
             {
               "title": "ARUGULA SALAD",
-              "description": "Arugula, Cucumber, Red Onion, Italian Vinaigrette",
+              "description": "Arugula, Cucumber, Red Onion, Italian Vinaigrette, Golden Beet",
               "allergens": []
             },
             {
@@ -798,7 +786,7 @@
           "id": "sweet-spot",
           "name": "Sweet Spot",
           "tagline": "A little something sweet to finish",
-          "hero": "Sweet Eat",
+          "hero": "Oatmeal Raisin Cookie*",
           "heroAllergens": [],
           "dishes": [
             {
@@ -827,7 +815,7 @@
         "dishes": [
           {
             "title": "SESAME FRIED RICE WITH SHRIMP",
-            "description": "shrimp, steamed jasmine rice, rice bran oil, Egg, soy sauce, green onions, Edamame, Sesame oil, Sugar, Vinegar",
+            "description": "shrimp, steamed jasmine rice, rice bran oil, Egg, soy sauce, green onions, carrots, zucchini, Sesame oil, Sugar, Vinegar",
             "allergens": [
               "Egg",
               "Sesame",
@@ -837,7 +825,7 @@
           },
           {
             "title": "SESAME CRISPY TOFU FRIED RICE",
-            "description": "tofu, steamed jasmine rice, celery, rice bran oil, pineapple chunks, red bell peppers, Egg, soy sauce, green onions, Edamame, Sesame oil, Sugar, Black Vinegar",
+            "description": "tofu, steamed jasmine rice, celery, rice bran oil, pineapple chunks, red bell peppers, Egg, soy sauce, green onions, carrots, zucchini, Sesame oil, Sugar, Black Vinegar",
             "allergens": [
               "Egg",
               "Sesame",
