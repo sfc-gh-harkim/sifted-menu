@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T21:50:10.930Z",
+  "generatedAt": "2026-12-22T16:47:51.382Z",
   "weekLabel": "Week of 21 December",
   "surveyUrl": "https://cxmresponse.omnixm.com/#/response?q=%26%25$%2Fsid232974%26%25$%2F%3D6399%3DRestaurant%3Dfalse%3D0%3D0%3D0%3DWebLink%3D0",
   "sources": [
@@ -411,9 +411,7 @@
             {
               "title": "Oven Roasted Chicken WITH LEMON AND DILL",
               "description": "Chicken Breast, Extra Virgin Olive Oil, Salt, Lemon Juice, Dill, Lemons",
-              "allergens": [
-                "Fish"
-              ]
+              "allergens": []
             },
             {
               "title": "GRILLED TOFU",
@@ -460,11 +458,6 @@
               "allergens": []
             },
             {
-              "title": "YORKSHIRE PUDDING",
-              "description": "Flour, Rice bran oil, Milk, Eggs, Salt,",
-              "allergens": []
-            },
-            {
               "title": "GLAZED CARROTS",
               "description": "carrots, salt, rice bran oil, honey, lemon juice, herbs",
               "allergens": []
@@ -476,6 +469,11 @@
                 "Milk",
                 "Wheat"
               ]
+            },
+            {
+              "title": "Roasted Potato with Herbs",
+              "description": "herbs, roasted potato, rice bran oil, salt, pepper, herbs, garlic, vegan butter",
+              "allergens": []
             }
           ],
           "inService": true
@@ -489,16 +487,18 @@
           "dishes": [
             {
               "title": "ROASTED SESAME GENERAL TSO'S CHICKEN",
-              "description": "chicken, hoisin sauce, tamari, rice vinegar, sambal, brown sugar, sesame oil, corn flour, chicken base, ginger, garlic, non-GMO rice bran oil, salt, black pepper",
+              "description": "chicken, hoisin sauce, tamari, rice vinegar, sambal, brown sugar, sesame oil, corn flour, chicken base, ginger, garlic, non-GMO rice bran oil, salt, black pepper, black sesame seeds",
               "allergens": [
+                "Sesame",
                 "Soy",
                 "Wheat"
               ]
             },
             {
               "title": "ROASTED SESAME GENERAL TSO'S TOFU",
-              "description": "tofu, hoisin sauce, tamari, rice vinegar, sambal, brown sugar, sesame oil, corn flour, chicken base, ginger, garlic, non-GMO rice bran oil, salt, black pepper",
+              "description": "tofu, hoisin sauce, tamari, rice vinegar, sambal, brown sugar, sesame oil, corn flour, chicken base, ginger, garlic, non-GMO rice bran oil, salt, black pepper, black sesame seeds",
               "allergens": [
+                "Sesame",
                 "Soy",
                 "Wheat"
               ]
@@ -512,11 +512,6 @@
               "title": "STEAMED GARLIC & GINGER BROCCOLI",
               "description": "broccoli, garlic, Ginger, Salt",
               "allergens": []
-            },
-            {
-              "title": "GENERAL TSO's SAUCE",
-              "description": "garlic, ginger, tamari, honey, chilies, cornstarch, vinegar",
-              "allergens": []
             }
           ],
           "inService": true
@@ -525,51 +520,10 @@
           "id": "hot-hands",
           "name": "Hot Hands",
           "tagline": "Sandwiches, pizzas, and other handhelds",
-          "hero": "Holiday Sausage Rolls",
+          "hero": "",
           "heroAllergens": [],
-          "dishes": [
-            {
-              "title": "HOLIDAY SAUSAGE ROLLS",
-              "description": "Puff Pastry, Egg, Ground Pork, Sage, Onion, Cranberry, Sugar, Cinnamon, allspice, nutmeg, salt, Poppy Seeds",
-              "allergens": [
-                "Wheat"
-              ]
-            },
-            {
-              "title": "WILD MUSHROOM AND ALMOND ROLL",
-              "description": "Mushroom, Onion, Almond, Parsley, Olive oil, Salt, Mushroom seasoning, Honey, Thyme",
-              "allergens": [
-                "Tree nuts (almond)",
-                "Wheat"
-              ]
-            },
-            {
-              "title": "ONION RINGS",
-              "description": "Onion Rings",
-              "allergens": [
-                "Egg",
-                "Milk",
-                "Soy",
-                "Wheat"
-              ]
-            },
-            {
-              "title": "FRENCH FRIES",
-              "description": "French fries",
-              "allergens": []
-            },
-            {
-              "title": "ARUGULA SALAD",
-              "description": "Arugula, Cucumber, Red Onion, Italian Vinaigrette, Golden Beet",
-              "allergens": []
-            },
-            {
-              "title": "CLASSIC MUSTARD SAUCE",
-              "description": "Onion, Mustard, Allspice, nutmeg, Salt, Sugar, Rice Bran Oil, Heavy Cream, Coriander",
-              "allergens": []
-            }
-          ],
-          "inService": true
+          "dishes": [],
+          "inService": false
         },
         {
           "id": "wrap-culture",
@@ -786,7 +740,7 @@
           "id": "sweet-spot",
           "name": "Sweet Spot",
           "tagline": "A little something sweet to finish",
-          "hero": "Oatmeal Raisin Cookie*",
+          "hero": "Double Chocolate Cookie*",
           "heroAllergens": [],
           "dishes": [
             {
@@ -795,7 +749,7 @@
               "allergens": []
             },
             {
-              "title": "Oatmeal Raisin Cookie*",
+              "title": "Double Chocolate Cookie*",
               "description": "",
               "allergens": [
                 "Egg",
