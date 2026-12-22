@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T16:47:51.382Z",
+  "generatedAt": "2026-12-22T21:58:56.453Z",
   "weekLabel": "Week of 21 December",
   "surveyUrl": "https://cxmresponse.omnixm.com/#/response?q=%26%25$%2Fsid232974%26%25$%2F%3D6399%3DRestaurant%3Dfalse%3D0%3D0%3D0%3DWebLink%3D0",
   "sources": [
@@ -428,13 +428,13 @@
               ]
             },
             {
-              "title": "Steamed Zucchini",
+              "title": "STEAMED ZUCCHINI",
               "description": "Zucchini",
               "allergens": []
             },
             {
-              "title": "VEGAN SOUP",
-              "description": "",
+              "title": "CLASSIC CHILI",
+              "description": "black beans, white beans, chili powder, smoked paprika, cumin, coriander, garlic, onion, canned tomato, ketchup, olive oil, water, cornstarch, salt, pepper",
               "allergens": []
             }
           ],
@@ -463,12 +463,9 @@
               "allergens": []
             },
             {
-              "title": "Mushroom GRAVY",
+              "title": "MUSHROOM GRAVY",
               "description": "Onion, garlic, Mushroom, Mushroom seasoning, butter, flour, heavy cream, sour cream, chives, vegetable stock",
-              "allergens": [
-                "Milk",
-                "Wheat"
-              ]
+              "allergens": []
             },
             {
               "title": "Roasted Potato with Herbs",
@@ -714,11 +711,6 @@
               "allergens": []
             },
             {
-              "title": "RED ONION",
-              "description": "red onion",
-              "allergens": []
-            },
-            {
               "title": "TOMATOES",
               "description": "",
               "allergens": []
@@ -861,22 +853,24 @@
             },
             {
               "title": "Roasted THAI TOFU with BASIL",
-              "description": "Tofu, Light soy sauce, White pepper, Garlic, Rice Bran oil, salt, cornstarch, thai basil, Shallot, red bell peppers, oyster sauce, dark soy sauce, vegan fish sauce, palm sugar, vegetable stock, mushroom stir fry sauce*, dark soy sauce, vegan fish sauce, palm sugar, vegetable stock, green beans.",
+              "description": "Tofu, Light soy sauce, White pepper, Garlic, Rice Bran oil, salt, cornstarch, thai basil, Shallot, red bell peppers, vegan oyster sauce, dark soy sauce, vegan fish sauce, palm sugar, vegetable stock, mushroom stir fry sauce*, dark soy sauce, vegan fish sauce, palm sugar, vegetable stock, green beans.",
               "allergens": [
                 "Soy"
               ]
             },
             {
-              "title": "SWEET & SOUR SAUCE",
-              "description": "garlic, sugar, chili, sambal, vinegar, ginegr",
+              "title": "SWEET & SOUR SESAME SAUCE",
+              "description": "garlic, sugar, chili, sambal, vinegar, ginger",
               "allergens": [
-                "Fish"
+                "Sesame"
               ]
             },
             {
               "title": "THAI BASIL CHICKEN",
-              "description": "Chicken Thighs, Light soy sauce, White pepper, Garlic, Rice Bran oil, salt, cornstarch, thai basil, Shallot, red bell peppers, oyster sauce, dark soy sauce, vegan fish sauce, sugar, vegetable stock\n\ngarlic ginger oyster sauce basil and fish sauce",
+              "description": "Chicken Thighs, Light soy sauce, White pepper, Garlic, Rice Bran oil, salt, cornstarch, thai basil, Shallot, red bell peppers, oyster sauce, dark soy sauce, vegan fish sauce, sugar, vegetable stock, garlic, ginger, oyster sauce, basil, fish sauce",
               "allergens": [
+                "Fish",
+                "Shellfish (oyster)",
                 "Soy"
               ]
             }
