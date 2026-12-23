@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T21:58:56.453Z",
+  "generatedAt": "2026-12-23T16:39:33.296Z",
   "weekLabel": "Week of 21 December",
   "surveyUrl": "https://cxmresponse.omnixm.com/#/response?q=%26%25$%2Fsid232974%26%25$%2F%3D6399%3DRestaurant%3Dfalse%3D0%3D0%3D0%3DWebLink%3D0",
   "sources": [
@@ -790,38 +790,10 @@
           "id": "pure",
           "name": "Pure",
           "tagline": "Clean, vibrant, plant-forward",
-          "hero": "Oven Roasted Chicken",
+          "hero": "",
           "heroAllergens": [],
-          "dishes": [
-            {
-              "title": "OVEN ROASTED CHICKEN",
-              "description": "chicken breast, kosher salt, black pepper, Olive oil, Herbs",
-              "allergens": []
-            },
-            {
-              "title": "CAULIFLOWER STEAK",
-              "description": "cauliflower, salt, black pepper, Olive oil",
-              "allergens": []
-            },
-            {
-              "title": "VEGAN SOUP",
-              "description": "",
-              "allergens": []
-            },
-            {
-              "title": "Steamed Potatoes",
-              "description": "Potatoes",
-              "allergens": [
-                "Milk"
-              ]
-            },
-            {
-              "title": "STEAMED CORN",
-              "description": "corn, salt, pepper",
-              "allergens": []
-            }
-          ],
-          "inService": true
+          "dishes": [],
+          "inService": false
         },
         {
           "id": "rotating-plate",
@@ -848,12 +820,12 @@
               "title": "STEAMED CAULIFLOWER with GARLIC & GINGER",
               "description": "Cauliflower, garlic, ginger, salt, pepper, vegan fish sauce",
               "allergens": [
-                "Sesame"
+                "Soy"
               ]
             },
             {
               "title": "Roasted THAI TOFU with BASIL",
-              "description": "Tofu, Light soy sauce, White pepper, Garlic, Rice Bran oil, salt, cornstarch, thai basil, Shallot, red bell peppers, vegan oyster sauce, dark soy sauce, vegan fish sauce, palm sugar, vegetable stock, mushroom stir fry sauce*, dark soy sauce, vegan fish sauce, palm sugar, vegetable stock, green beans.",
+              "description": "Tofu, Light soy sauce, White pepper, Garlic, Rice Bran oil, salt, cornstarch, thai basil, onion, green bell peppers, vegan oyster sauce, dark soy sauce, vegan fish sauce, palm sugar, vegetable stock, mushroom stir fry sauce*, dark soy sauce, vegan fish sauce, palm sugar, vegetable stock, green beans.",
               "allergens": [
                 "Soy"
               ]
@@ -867,7 +839,7 @@
             },
             {
               "title": "THAI BASIL CHICKEN",
-              "description": "Chicken Thighs, Light soy sauce, White pepper, Garlic, Rice Bran oil, salt, cornstarch, thai basil, Shallot, red bell peppers, oyster sauce, dark soy sauce, vegan fish sauce, sugar, vegetable stock, garlic, ginger, oyster sauce, basil, fish sauce",
+              "description": "Chicken Thighs, Light soy sauce, White pepper, Garlic, Rice Bran oil, salt, cornstarch, thai basil, green bell peppers, oyster sauce, dark soy sauce, vegan fish sauce, sugar, vegetable stock, garlic, ginger, oyster sauce, basil, fish sauce, onion",
               "allergens": [
                 "Fish",
                 "Shellfish (oyster)",
@@ -885,13 +857,13 @@
           "heroAllergens": [],
           "dishes": [
             {
-              "title": "Chopped Salad",
-              "description": "Romaine lettuce, Red Cabbage, Garbanzo Bean, Tomato, Cucumber, Pickled Red Onion, Pickling Spice, Pepperoncini Peppers, Red Wine Vinegar, Oregano, Basil, Onion Powder, Salt, Black Pepper, Olive Oil, Rice Bran Oil, Basil, jalapeno, garlic powder, pickled cauliflower, carrot, garlic, cucumber, celery",
+              "title": "Mojo Mint Salad",
+              "description": "arugula, cucumbers, carrot, red bell pepper, mojo dressing (Orange, lime, garlic, and oregano, Dijon mustard*, Rice Bran Oil, Vinegar, Cumin, Pepper, Salt, Cilantro, agave) tomato, mint, garlic, salt",
               "allergens": []
             },
             {
               "title": "Veggie Supreme Pizza",
-              "description": "Pizza Dough (Flour, Barley Malt, Yeast, Olive Oil, Salt, Edison Bread Flour)",
+              "description": "Pizza Dough (Flour, Barley Malt, Yeast, Olive Oil, Salt, Edison Bread Flour) garlic confit, onions, mushrooms, zucchini",
               "allergens": [
                 "Milk",
                 "Wheat"
@@ -907,7 +879,7 @@
             },
             {
               "title": "Meat Lovers Pizza",
-              "description": "Pizza dough (Flour, Barley Malt, Yeast, Olive Oil, Salt, Edison Bread Flour)",
+              "description": "Pizza dough (Flour, Barley Malt, Yeast, Olive Oil, Salt, Edison Bread Flour), pepperoni, bratwurst, parmesan, marinara, crushed red pepper",
               "allergens": [
                 "Milk",
                 "Wheat"
@@ -1121,6 +1093,11 @@
             },
             {
               "title": "MANGO",
+              "description": "",
+              "allergens": []
+            },
+            {
+              "title": "VEGAN SOUP",
               "description": "",
               "allergens": []
             }
