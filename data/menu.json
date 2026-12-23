@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T16:39:33.296Z",
+  "generatedAt": "2026-12-23T21:56:52.770Z",
   "weekLabel": "Week of 21 December",
   "surveyUrl": "https://cxmresponse.omnixm.com/#/response?q=%26%25$%2Fsid232974%26%25$%2F%3D6399%3DRestaurant%3Dfalse%3D0%3D0%3D0%3DWebLink%3D0",
   "sources": [
@@ -832,7 +832,7 @@
             },
             {
               "title": "SWEET & SOUR SESAME SAUCE",
-              "description": "garlic, sugar, chili, sambal, vinegar, ginger",
+              "description": "garlic, sugar, chili, sambal, vinegar, ginger, Sesame",
               "allergens": [
                 "Sesame"
               ]
@@ -858,12 +858,12 @@
           "dishes": [
             {
               "title": "Mojo Mint Salad",
-              "description": "arugula, cucumbers, carrot, red bell pepper, mojo dressing (Orange, lime, garlic, and oregano, Dijon mustard*, Rice Bran Oil, Vinegar, Cumin, Pepper, Salt, Cilantro, agave) tomato, mint, garlic, salt",
+              "description": "arugula, cucumbers, carrot, red bell pepper, mojo dressing (Orange, lime, garlic, and oregano, Dijon mustard*, Rice Bran Oil, mushroom seasoning, Vinegar, Cumin, Pepper, Salt, Cilantro, agave) tomato, mint, garlic, salt",
               "allergens": []
             },
             {
               "title": "Veggie Supreme Pizza",
-              "description": "Pizza Dough (Flour, Barley Malt, Yeast, Olive Oil, Salt, Edison Bread Flour) garlic confit, onions, mushrooms, zucchini",
+              "description": "Pizza Dough (Flour, Barley Malt, Yeast, Olive Oil, Salt, Edison Bread Flour) garlic confit, onions, mushrooms, zucchini, cheese",
               "allergens": [
                 "Milk",
                 "Wheat"
@@ -879,7 +879,7 @@
             },
             {
               "title": "Meat Lovers Pizza",
-              "description": "Pizza dough (Flour, Barley Malt, Yeast, Olive Oil, Salt, Edison Bread Flour), pepperoni, bratwurst, parmesan, marinara, crushed red pepper",
+              "description": "Pizza dough (Flour, Barley Malt, Yeast, Olive Oil, Salt, Edison Bread Flour) bratwurst, parmesan, marinara, crushed red pepper",
               "allergens": [
                 "Milk",
                 "Wheat"
@@ -1097,8 +1097,8 @@
               "allergens": []
             },
             {
-              "title": "VEGAN SOUP",
-              "description": "",
+              "title": "CURRIED BUTTERNUT SQUASH SOUP",
+              "description": "Butternut Squash, Apple Cider Reduction, olive oil, salt, pepper, vegetable stock, curry powder*, kashmiri chili powder, turmeric, Garam masala*, cornstarch",
               "allergens": []
             }
           ],
@@ -1139,12 +1139,13 @@
             "title": "Pork Hash with Poached Egg and Bernaise",
             "description": "Pork, Onion, Potato, Parsley, Tarragon, Egg, Butter, Lemon Juice, Paprika, Salt, Peper, Rice Bran Oil, Cayenne Pepper",
             "allergens": [
-              "Egg"
+              "Egg",
+              "Milk"
             ]
           },
           {
             "title": "Tofu Hash, Poached Egg and Bernaise",
-            "description": "Tofu, Rice Bran Oil, Salt, Pepper, Egg, Lemon Juice, Tarragon, Cayenne Pepper, Paprika, Parsley, Onion, potato",
+            "description": "Tofu, Rice Bran Oil, Salt, Pepper, Egg, Lemon Juice, Tarragon, Cayenne Pepper, Paprika, Parsley, Onion, potato, Vegan Butter",
             "allergens": [
               "Egg",
               "Soy"
